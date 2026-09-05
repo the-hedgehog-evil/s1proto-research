@@ -1,0 +1,422 @@
+{
+  "rom": "PROTOTYPE_ROM",
+  "size": 524288,
+  "sha1": "0b38a66d5e2ffa2394fccb41e4871419cd0a077d",
+  "expected_size": 524288,
+  "expected_sha1": "0b38a66d5e2ffa2394fccb41e4871419cd0a077d",
+  "exact_anchor_match": true,
+  "header": {
+    "system": "SEGA MEGA DRIVE",
+    "copyright": "(C)SEGA 1989.JAN",
+    "domestic_title": "",
+    "international_title": "",
+    "serial": "GM 00000000-00",
+    "stored_checksum": 0,
+    "rom_start": 0,
+    "rom_end": 524287,
+    "ram_start": 16711680,
+    "ram_end": 16777215,
+    "region": "JU"
+  },
+  "stored_checksum": "0x0000",
+  "calculated_checksum": "0x0740",
+  "vectors": [
+    {
+      "index": 0,
+      "name": "initial stack",
+      "address": "0xFFFE00"
+    },
+    {
+      "index": 1,
+      "name": "reset",
+      "address": "0x000206"
+    },
+    {
+      "index": 2,
+      "name": "bus error",
+      "address": "0x0003D0"
+    },
+    {
+      "index": 3,
+      "name": "address error",
+      "address": "0x0003D8"
+    },
+    {
+      "index": 4,
+      "name": "illegal instruction",
+      "address": "0x0003E0"
+    },
+    {
+      "index": 5,
+      "name": "divide by zero",
+      "address": "0x0003EC"
+    },
+    {
+      "index": 6,
+      "name": "CHK",
+      "address": "0x0003F4"
+    },
+    {
+      "index": 7,
+      "name": "TRAPV",
+      "address": "0x0003FC"
+    },
+    {
+      "index": 8,
+      "name": "privilege violation",
+      "address": "0x000404"
+    },
+    {
+      "index": 9,
+      "name": "trace",
+      "address": "0x00040C"
+    },
+    {
+      "index": 10,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000414"
+    },
+    {
+      "index": 11,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000420"
+    },
+    {
+      "index": 12,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x00042C"
+    },
+    {
+      "index": 13,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x00042C"
+    },
+    {
+      "index": 14,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x00042C"
+    },
+    {
+      "index": 15,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x00042C"
+    },
+    {
+      "index": 16,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x00042C"
+    },
+    {
+      "index": 17,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x00042C"
+    },
+    {
+      "index": 18,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x00042C"
+    },
+    {
+      "index": 19,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x00042C"
+    },
+    {
+      "index": 20,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x00042C"
+    },
+    {
+      "index": 21,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x00042C"
+    },
+    {
+      "index": 22,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x00042C"
+    },
+    {
+      "index": 23,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x00042C"
+    },
+    {
+      "index": 24,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x00042C"
+    },
+    {
+      "index": 25,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 26,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 27,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 28,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000F04"
+    },
+    {
+      "index": 29,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 30,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000B0A"
+    },
+    {
+      "index": 31,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 32,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 33,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 34,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 35,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 36,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 37,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 38,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 39,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 40,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 41,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 42,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 43,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 44,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 45,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 46,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 47,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 48,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 49,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 50,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 51,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 52,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 53,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 54,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 55,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 56,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 57,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 58,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 59,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 60,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 61,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 62,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    },
+    {
+      "index": 63,
+      "name": "REDACTED_LOCAL_PATH",
+      "address": "0x000200"
+    }
+  ],
+  "selected_entries": {
+    "reset_vector": "0x000206",
+    "init": "0x00036A",
+    "mode_loop": "0x00038E",
+    "mode_table": "0x00039C",
+    "sound_loader": "0x001136",
+    "level": "0x002BCE",
+    "level_data_load": "0x00480A",
+    "level_layout_load": "0x0048BA",
+    "execute_objects": "0x008536",
+    "build_sprites": "0x0087A6",
+    "vblank": "0x000B0A",
+    "hblank": "0x000F04"
+  },
+  "zone_table_offset": "0x01220A",
+  "zone_records": [
+    {
+      "plc_primary": 4,
+      "level_art_pointer": 205536,
+      "plc_secondary": 5,
+      "map16_pointer": 196608,
+      "map256_pointer": 210568,
+      "music_id": 129,
+      "palette_id": 4,
+      "palette_id_copy": 4
+    },
+    {
+      "plc_primary": 6,
+      "level_art_pointer": 220920,
+      "plc_secondary": 7,
+      "map16_pointer": 219400,
+      "map256_pointer": 225684,
+      "music_id": 130,
+      "palette_id": 5,
+      "palette_id_copy": 5
+    },
+    {
+      "plc_primary": 8,
+      "level_art_pointer": 236052,
+      "plc_secondary": 9,
+      "map16_pointer": 233252,
+      "map256_pointer": 246360,
+      "music_id": 131,
+      "palette_id": 6,
+      "palette_id_copy": 6
+    },
+    {
+      "plc_primary": 10,
+      "level_art_pointer": 290080,
+      "plc_secondary": 11,
+      "map16_pointer": 286720,
+      "map256_pointer": 304040,
+      "music_id": 132,
+      "palette_id": 7,
+      "palette_id_copy": 7
+    },
+    {
+      "plc_primary": 12,
+      "level_art_pointer": 317688,
+      "plc_secondary": 13,
+      "map16_pointer": 314168,
+      "map256_pointer": 331220,
+      "music_id": 133,
+      "palette_id": 8,
+      "palette_id_copy": 8
+    },
+    {
+      "plc_primary": 14,
+      "level_art_pointer": 342532,
+      "plc_secondary": 15,
+      "map16_pointer": 340212,
+      "map256_pointer": 349324,
+      "music_id": 134,
+      "palette_id": 9,
+      "palette_id_copy": 9
+    }
+  ]
+}

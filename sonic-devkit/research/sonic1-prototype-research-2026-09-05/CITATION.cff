@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Sonic 1 Prototype Research Project"
+message: "If this research package is useful, please cite the repository and exact release commit."
+type: software
+authors:
+  - name: "Prototype Research Contributors"
+date-released: 2026-09-05
+version: "0.1.0-research"
+license: MIT
+repository-code: "https://github.com/REPLACE_WITH_RESEARCH_REPOSITORY"
+keywords:
+  - Sega Genesis
+  - Sonic the Hedgehog
+  - reverse engineering
+  - prototype preservation
+  - 68000

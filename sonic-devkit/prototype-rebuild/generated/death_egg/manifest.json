@@ -1,0 +1,24 @@
+{
+  "source": "Sonic 2 CPZ/DEZ shared Death Egg assets",
+  "slice": {
+    "source_128_rows": 8,
+    "s1_columns": 32,
+    "s1_rows": 4
+  },
+  "art_tiles": 867,
+  "map16_blocks": 92,
+  "map256_chunks": 16,
+  "layout_bytes": 130,
+  "objects_imported": true,
+  "rings_imported": false,
+  "object_stream": "REDACTED_LOCAL_PATH",
+  "object_stream_sha1": "0435ff9b9bc282b307342f22fe87cfbc027ba84b",
+  "object_placements": 5,
+  "object_translation_counts": {
+    "translated_s1_handler": 4,
+    "unsupported_s2_placeholder": 1
+  },
+  "object_import_status": "S2 placements translated to prototype S1 handlers; unsupported IDs use explicit 0x71 placeholders",
+  "rings_status": "DEZ_1 contains no ring placement records",
+  "renderer": "prototype normal-level engine through SS1 route alias"
+}

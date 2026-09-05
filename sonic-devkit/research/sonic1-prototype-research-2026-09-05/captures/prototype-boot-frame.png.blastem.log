@@ -1,0 +1,34 @@
+width: 640, height: 480
+Window created with size: 640 x 480
+config says: 512
+Initialized audio at frequency 48000 with a 1024 sample buffer, 32-bit float format
+Min samples buffered before audio start: 800
+Product ID: 00000000
+SHA1: 0b38a66d5e2ffa2394fccb41e4871419cd0a077d
+Not found in ROM DB, examining header
+
+Min samples buffered before audio start: 800
+IO port 1 connected to gamepad #1 with type '6-button gamepad'
+IO port 2 connected to gamepad #2 with type '6-button gamepad'
+IO port EXT connected to device 'None'
+No SDL 2 mapping exists for input a on gamepad 0
+Joystick 0 added: ShanWan Controller Adapter
+	Num Axes: 6
+	Num Buttons: 16
+	Num Hats: 1
+No SDL 2 mapping exists for input a on gamepad 1
+No SDL 2 mapping exists for input a on gamepad 2
+No SDL 2 mapping exists for input a on gamepad 3
+Joystick 1 added: ShanWan Controller Adapter
+	Num Axes: 6
+	Num Buttons: 16
+	Num Hats: 1
+Joystick 2 added: ShanWan Controller Adapter
+	Num Axes: 6
+	Num Buttons: 16
+	Num Hats: 1
+Joystick 3 added: ShanWan Controller Adapter
+	Num Axes: 6
+	Num Buttons: 16
+	Num Hats: 1
+

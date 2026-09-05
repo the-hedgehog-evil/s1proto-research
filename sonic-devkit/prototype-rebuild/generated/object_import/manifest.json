@@ -1,0 +1,5454 @@
+{
+  "format": "six_byte_sonic_object_placement_records",
+  "source_s1": "REDACTED_LOCAL_PATH",
+  "source_s2": "REDACTED_LOCAL_PATH",
+  "placeholder_id": "0x71",
+  "placeholder_handler": "Sonic 1 Invisibarrier",
+  "shared_ids": {
+    "0x25": "ring",
+    "0x26": "monitor",
+    "0x27": "explosion",
+    "0x28": "animal",
+    "0x29": "points",
+    "0x36": "spikes",
+    "0x38": "shield",
+    "0x41": "spring"
+  },
+  "translations": {
+    "0x2D": {
+      "target_id": "0x71",
+      "detail": "one_way_barrier_to_invisible_barrier"
+    },
+    "0x44": {
+      "target_id": "0x47",
+      "detail": "round_bumper_to_bumper"
+    },
+    "0x47": {
+      "target_id": "0x32",
+      "detail": "button_to_button"
+    }
+  },
+  "s1_streams": {
+    "ghz1.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "08da1398c7a7200584e2218d3bdc800aefe6509d",
+      "bytes": 1290,
+      "placements": 214,
+      "object_ids": {
+        "0x0D": 1,
+        "0x11": 3,
+        "0x18": 20,
+        "0x1A": 3,
+        "0x1C": 6,
+        "0x1F": 3,
+        "0x22": 11,
+        "0x25": 82,
+        "0x26": 10,
+        "0x2B": 5,
+        "0x36": 23,
+        "0x3B": 7,
+        "0x40": 3,
+        "0x41": 4,
+        "0x42": 10,
+        "0x44": 12,
+        "0x49": 3,
+        "0x4B": 1,
+        "0x79": 2,
+        "0x7D": 4
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "ghz2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "44114486c0576c60385d5a9606bd2797f98b02f9",
+      "bytes": 1470,
+      "placements": 244,
+      "object_ids": {
+        "0x0D": 1,
+        "0x11": 4,
+        "0x15": 3,
+        "0x18": 9,
+        "0x1A": 4,
+        "0x1C": 8,
+        "0x1F": 4,
+        "0x22": 12,
+        "0x25": 74,
+        "0x26": 10,
+        "0x2B": 9,
+        "0x36": 33,
+        "0x3B": 11,
+        "0x3C": 6,
+        "0x40": 6,
+        "0x41": 6,
+        "0x42": 11,
+        "0x44": 22,
+        "0x49": 4,
+        "0x4B": 1,
+        "0x79": 1,
+        "0x7D": 4
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "ghz3 (REV01).bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "9625f96f187581122b3302bb6dd73407f97083b7",
+      "bytes": 1722,
+      "placements": 286,
+      "object_ids": {
+        "0x11": 4,
+        "0x15": 2,
+        "0x17": 4,
+        "0x18": 17,
+        "0x1A": 12,
+        "0x1C": 8,
+        "0x1F": 3,
+        "0x22": 24,
+        "0x25": 74,
+        "0x26": 20,
+        "0x36": 19,
+        "0x3B": 7,
+        "0x3C": 12,
+        "0x3E": 1,
+        "0x40": 6,
+        "0x41": 13,
+        "0x42": 11,
+        "0x44": 40,
+        "0x49": 4,
+        "0x79": 4
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "lz1 (REV01).bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "484dae619d6c387684c8904a061615b4cffd34a5",
+      "bytes": 1140,
+      "placements": 189,
+      "object_ids": {
+        "0x0D": 1,
+        "0x16": 8,
+        "0x25": 29,
+        "0x26": 5,
+        "0x2C": 8,
+        "0x2D": 21,
+        "0x32": 10,
+        "0x36": 18,
+        "0x41": 2,
+        "0x4B": 1,
+        "0x52": 1,
+        "0x56": 10,
+        "0x57": 4,
+        "0x60": 1,
+        "0x61": 21,
+        "0x62": 2,
+        "0x63": 13,
+        "0x64": 16,
+        "0x65": 8,
+        "0x71": 4,
+        "0x79": 1,
+        "0x7D": 4
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "lz2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "427911150d7b6410e628a95e5dcd0e2b490a7f8d",
+      "bytes": 834,
+      "placements": 138,
+      "object_ids": {
+        "0x0C": 1,
+        "0x0D": 1,
+        "0x16": 6,
+        "0x25": 15,
+        "0x26": 9,
+        "0x2C": 7,
+        "0x2D": 4,
+        "0x32": 3,
+        "0x36": 24,
+        "0x41": 2,
+        "0x4B": 1,
+        "0x56": 3,
+        "0x57": 5,
+        "0x60": 4,
+        "0x61": 3,
+        "0x62": 2,
+        "0x63": 10,
+        "0x64": 15,
+        "0x65": 17,
+        "0x79": 1,
+        "0x7D": 4
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "lz3 (REV01).bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "fca73b2ac66d365cff580c43ba3388aeb603e28b",
+      "bytes": 1476,
+      "placements": 245,
+      "object_ids": {
+        "0x0B": 5,
+        "0x0C": 1,
+        "0x16": 14,
+        "0x25": 6,
+        "0x26": 17,
+        "0x2C": 7,
+        "0x2D": 25,
+        "0x32": 10,
+        "0x36": 39,
+        "0x3E": 1,
+        "0x41": 3,
+        "0x56": 9,
+        "0x57": 8,
+        "0x60": 1,
+        "0x61": 19,
+        "0x62": 5,
+        "0x63": 13,
+        "0x64": 21,
+        "0x65": 35,
+        "0x71": 3,
+        "0x79": 2
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "mz1 (REV01).bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "a92aab9d57e0cb8319064f3cf7f3834c478fcd30",
+      "bytes": 876,
+      "placements": 145,
+      "object_ids": {
+        "0x0D": 1,
+        "0x13": 4,
+        "0x22": 4,
+        "0x25": 35,
+        "0x26": 10,
+        "0x2F": 22,
+        "0x30": 5,
+        "0x31": 4,
+        "0x32": 1,
+        "0x33": 1,
+        "0x36": 2,
+        "0x46": 26,
+        "0x4B": 1,
+        "0x52": 2,
+        "0x54": 10,
+        "0x55": 5,
+        "0x71": 3,
+        "0x78": 3,
+        "0x79": 1,
+        "0x7D": 4
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "mz2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "4a391c5382133bdb535b3dabd109883c08394426",
+      "bytes": 1194,
+      "placements": 198,
+      "object_ids": {
+        "0x0D": 1,
+        "0x13": 10,
+        "0x15": 4,
+        "0x22": 5,
+        "0x25": 23,
+        "0x26": 11,
+        "0x2F": 10,
+        "0x30": 2,
+        "0x31": 4,
+        "0x32": 2,
+        "0x33": 3,
+        "0x36": 9,
+        "0x41": 1,
+        "0x46": 39,
+        "0x4B": 1,
+        "0x4C": 3,
+        "0x4E": 1,
+        "0x51": 17,
+        "0x52": 4,
+        "0x54": 17,
+        "0x55": 11,
+        "0x71": 4,
+        "0x78": 10,
+        "0x79": 1,
+        "0x7D": 4
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "mz3.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "ed37abea0e641ca9e07af509bd5c950470dd4b87",
+      "bytes": 1398,
+      "placements": 232,
+      "object_ids": {
+        "0x13": 18,
+        "0x15": 3,
+        "0x22": 3,
+        "0x25": 31,
+        "0x26": 7,
+        "0x2F": 5,
+        "0x30": 7,
+        "0x31": 15,
+        "0x32": 1,
+        "0x33": 2,
+        "0x36": 23,
+        "0x3E": 1,
+        "0x41": 1,
+        "0x46": 34,
+        "0x4C": 1,
+        "0x51": 13,
+        "0x52": 3,
+        "0x53": 5,
+        "0x54": 21,
+        "0x55": 21,
+        "0x71": 6,
+        "0x78": 8,
+        "0x79": 2
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "slz1.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "26af509eacc703eac83ae4295995b6d0901da12d",
+      "bytes": 1344,
+      "placements": 223,
+      "object_ids": {
+        "0x0D": 1,
+        "0x13": 11,
+        "0x1C": 11,
+        "0x25": 54,
+        "0x26": 15,
+        "0x3C": 4,
+        "0x41": 16,
+        "0x4B": 1,
+        "0x53": 10,
+        "0x59": 5,
+        "0x5A": 44,
+        "0x5B": 15,
+        "0x5C": 1,
+        "0x5D": 8,
+        "0x5F": 13,
+        "0x60": 9,
+        "0x7D": 4
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "slz2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "5adb7a2f82823f0a412d604475a86e2efb471cbe",
+      "bytes": 1128,
+      "placements": 187,
+      "object_ids": {
+        "0x0D": 1,
+        "0x13": 1,
+        "0x18": 3,
+        "0x1C": 1,
+        "0x25": 65,
+        "0x26": 8,
+        "0x41": 15,
+        "0x53": 8,
+        "0x56": 8,
+        "0x59": 5,
+        "0x5A": 16,
+        "0x5B": 3,
+        "0x5C": 1,
+        "0x5D": 14,
+        "0x5E": 5,
+        "0x5F": 20,
+        "0x60": 7,
+        "0x7D": 5
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "slz3.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "d122e2cc50724f68284c2723d1f895785998d3af",
+      "bytes": 1506,
+      "placements": 250,
+      "object_ids": {
+        "0x13": 7,
+        "0x15": 2,
+        "0x18": 4,
+        "0x1C": 7,
+        "0x25": 65,
+        "0x26": 17,
+        "0x3C": 4,
+        "0x3E": 1,
+        "0x41": 11,
+        "0x53": 9,
+        "0x56": 16,
+        "0x59": 6,
+        "0x5A": 8,
+        "0x5B": 5,
+        "0x5C": 1,
+        "0x5D": 14,
+        "0x5E": 11,
+        "0x5F": 48,
+        "0x60": 12,
+        "0x79": 1
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "syz1.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "4cc6ac25987f04d2a951bd8458f98e360f6ab435",
+      "bytes": 1164,
+      "placements": 193,
+      "object_ids": {
+        "0x0D": 1,
+        "0x12": 8,
+        "0x18": 8,
+        "0x1F": 9,
+        "0x22": 10,
+        "0x25": 42,
+        "0x26": 6,
+        "0x32": 2,
+        "0x41": 30,
+        "0x43": 2,
+        "0x47": 13,
+        "0x4B": 1,
+        "0x50": 3,
+        "0x56": 41,
+        "0x57": 2,
+        "0x58": 8,
+        "0x79": 2,
+        "0x7D": 4
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "syz2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "2acf4b565734c8e5adfee9d46ec9fda5fba7f587",
+      "bytes": 1386,
+      "placements": 230,
+      "object_ids": {
+        "0x0D": 2,
+        "0x12": 4,
+        "0x18": 11,
+        "0x1F": 10,
+        "0x22": 3,
+        "0x25": 67,
+        "0x26": 3,
+        "0x41": 24,
+        "0x43": 2,
+        "0x47": 13,
+        "0x4B": 2,
+        "0x50": 5,
+        "0x56": 57,
+        "0x57": 1,
+        "0x58": 12,
+        "0x71": 3,
+        "0x79": 1,
+        "0x7D": 9
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "syz3 (REV01).bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "d9f3afe2804ef5d4ccfcd89205bea73ee43bce07",
+      "bytes": 1548,
+      "placements": 257,
+      "object_ids": {
+        "0x12": 9,
+        "0x18": 24,
+        "0x1F": 14,
+        "0x22": 6,
+        "0x25": 46,
+        "0x26": 11,
+        "0x32": 2,
+        "0x3E": 1,
+        "0x41": 17,
+        "0x47": 17,
+        "0x50": 2,
+        "0x56": 80,
+        "0x57": 2,
+        "0x58": 14,
+        "0x71": 9,
+        "0x79": 2
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "sbz1 (REV01).bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "2a3454d83f5411f4359083efa360040108900fbe",
+      "bytes": 1854,
+      "placements": 308,
+      "object_ids": {
+        "0x0D": 1,
+        "0x1E": 4,
+        "0x25": 45,
+        "0x26": 15,
+        "0x2A": 8,
+        "0x32": 4,
+        "0x41": 3,
+        "0x52": 6,
+        "0x53": 3,
+        "0x5F": 6,
+        "0x66": 2,
+        "0x69": 25,
+        "0x6A": 3,
+        "0x6B": 11,
+        "0x6C": 48,
+        "0x6D": 23,
+        "0x6E": 17,
+        "0x6F": 6,
+        "0x70": 12,
+        "0x71": 50,
+        "0x78": 9,
+        "0x79": 2,
+        "0x7D": 4
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "sbz2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "25c63843fe1adfb4ef118340d66c8ecf4d5a1d66",
+      "bytes": 1758,
+      "placements": 292,
+      "object_ids": {
+        "0x15": 12,
+        "0x1E": 6,
+        "0x25": 49,
+        "0x26": 25,
+        "0x2A": 6,
+        "0x32": 3,
+        "0x41": 2,
+        "0x52": 1,
+        "0x53": 10,
+        "0x5F": 12,
+        "0x67": 8,
+        "0x68": 20,
+        "0x69": 31,
+        "0x6A": 11,
+        "0x6B": 6,
+        "0x6C": 16,
+        "0x6D": 19,
+        "0x6E": 35,
+        "0x71": 4,
+        "0x72": 8,
+        "0x78": 7
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "sbz3.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "6c8c09f5d6d2b99f5e6805abab1932cb1d4f2ba7",
+      "bytes": 1176,
+      "placements": 195,
+      "object_ids": {
+        "0x0C": 1,
+        "0x16": 2,
+        "0x25": 28,
+        "0x26": 7,
+        "0x2C": 12,
+        "0x2D": 30,
+        "0x32": 11,
+        "0x36": 15,
+        "0x41": 9,
+        "0x52": 1,
+        "0x56": 10,
+        "0x57": 16,
+        "0x60": 5,
+        "0x61": 15,
+        "0x62": 12,
+        "0x64": 16,
+        "0x6B": 2,
+        "0x79": 2
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    },
+    "fz.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "84e292cb4ee2a620783cb321504325a176096c96",
+      "bytes": 18,
+      "placements": 2,
+      "object_ids": {
+        "0x71": 1
+      },
+      "mode": "preserved_sonic_1_placement_stream"
+    }
+  },
+  "s2_streams": {
+    "ARZ_1.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "ce62e5f13c095736765a3e33164f1feaea4ba1a5",
+      "translated_sha1": "fed495bd6a1db8668da5e789f64fbcb1d3056bfd",
+      "source_bytes": 1092,
+      "translated_bytes": 1098,
+      "placements": 182,
+      "counts": {
+        "shared_s1_handler": 22,
+        "unsupported_s2_placeholder": 160
+      },
+      "source_object_counts": {
+        "0x02": 2,
+        "0x03": 33,
+        "0x0C": 6,
+        "0x0D": 5,
+        "0x0E": 11,
+        "0x11": 17,
+        "0x18": 11,
+        "0x1F": 5,
+        "0x22": 8,
+        "0x23": 5,
+        "0x24": 10,
+        "0x26": 13,
+        "0x2B": 4,
+        "0x2C": 34,
+        "0x36": 1,
+        "0x40": 6,
+        "0x41": 8,
+        "0x79": 3
+      },
+      "id_mappings": {
+        "0x02": {
+          "source_id": 2,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 33
+        },
+        "0x0C": {
+          "source_id": 12,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x0E": {
+          "source_id": 14,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x11": {
+          "source_id": 17,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 17
+        },
+        "0x18": {
+          "source_id": 24,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x1F": {
+          "source_id": 31,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x22": {
+          "source_id": 34,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x23": {
+          "source_id": 35,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x24": {
+          "source_id": 36,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 13
+        },
+        "0x2B": {
+          "source_id": 43,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x2C": {
+          "source_id": 44,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 34
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 1
+        },
+        "0x40": {
+          "source_id": 64,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 8
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        }
+      }
+    },
+    "ARZ_2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "33d8fc29dbaaa8993b213d2f401e4ef01e52bc2f",
+      "translated_sha1": "f1b53f25c3d84ef3853cf52d0a3d207027c983f8",
+      "source_bytes": 1332,
+      "translated_bytes": 1338,
+      "placements": 222,
+      "counts": {
+        "shared_s1_handler": 35,
+        "unsupported_s2_placeholder": 187
+      },
+      "source_object_counts": {
+        "0x02": 13,
+        "0x03": 29,
+        "0x0C": 19,
+        "0x0D": 4,
+        "0x0E": 9,
+        "0x11": 21,
+        "0x15": 4,
+        "0x18": 10,
+        "0x1F": 10,
+        "0x22": 16,
+        "0x23": 11,
+        "0x24": 10,
+        "0x26": 18,
+        "0x2B": 7,
+        "0x2C": 9,
+        "0x3E": 1,
+        "0x40": 10,
+        "0x41": 17,
+        "0x79": 4
+      },
+      "id_mappings": {
+        "0x02": {
+          "source_id": 2,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 13
+        },
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 29
+        },
+        "0x0C": {
+          "source_id": 12,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 19
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x0E": {
+          "source_id": 14,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x11": {
+          "source_id": 17,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 21
+        },
+        "0x15": {
+          "source_id": 21,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x18": {
+          "source_id": 24,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x1F": {
+          "source_id": 31,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x22": {
+          "source_id": 34,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 16
+        },
+        "0x23": {
+          "source_id": 35,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x24": {
+          "source_id": 36,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 18
+        },
+        "0x2B": {
+          "source_id": 43,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x2C": {
+          "source_id": 44,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x3E": {
+          "source_id": 62,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x40": {
+          "source_id": 64,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 17
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        }
+      }
+    },
+    "CNZ 1 bumpers.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "e753d5afa0879b2ac428ec19fe44e9b1c31bea83",
+      "translated_sha1": "ee4ceddd377215ef12030e7cb0d288026b0e706b",
+      "source_bytes": 324,
+      "translated_bytes": 330,
+      "placements": 54,
+      "counts": {
+        "unsupported_s2_placeholder": 54
+      },
+      "source_object_counts": {
+        "0x00": 1,
+        "0x01": 12,
+        "0x02": 2,
+        "0x03": 11,
+        "0x04": 11,
+        "0x05": 2,
+        "0x06": 10,
+        "0x07": 5
+      },
+      "id_mappings": {
+        "0x00": {
+          "source_id": 0,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x01": {
+          "source_id": 1,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 12
+        },
+        "0x02": {
+          "source_id": 2,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x04": {
+          "source_id": 4,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x05": {
+          "source_id": 5,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x06": {
+          "source_id": 6,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x07": {
+          "source_id": 7,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        }
+      }
+    },
+    "CNZ 2 bumpers.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "842e85ea466cd1f27585dca901ec09bc6c821ea2",
+      "translated_sha1": "5f4df6e000b44d251acec90f27bbc5733b4dd473",
+      "source_bytes": 324,
+      "translated_bytes": 330,
+      "placements": 54,
+      "counts": {
+        "unsupported_s2_placeholder": 54
+      },
+      "source_object_counts": {
+        "0x00": 2,
+        "0x01": 8,
+        "0x02": 12,
+        "0x03": 9,
+        "0x04": 2,
+        "0x05": 5,
+        "0x07": 16
+      },
+      "id_mappings": {
+        "0x00": {
+          "source_id": 0,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x01": {
+          "source_id": 1,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x02": {
+          "source_id": 2,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 12
+        },
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x04": {
+          "source_id": 4,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x05": {
+          "source_id": 5,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x07": {
+          "source_id": 7,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 16
+        }
+      }
+    },
+    "CNZ_1 (REV00).bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "4d464c3dbea6d761094ca7b94ab70c853dbcbe99",
+      "translated_sha1": "9bc0def39eeb24b61f1d9389be9955366f53429c",
+      "source_bytes": 1716,
+      "translated_bytes": 1722,
+      "placements": 286,
+      "counts": {
+        "shared_s1_handler": 22,
+        "translated_s1_handler": 74,
+        "unsupported_s2_placeholder": 190
+      },
+      "source_object_counts": {
+        "0x03": 6,
+        "0x04": 18,
+        "0x05": 7,
+        "0x06": 38,
+        "0x0D": 1,
+        "0x26": 13,
+        "0x36": 4,
+        "0x41": 5,
+        "0x44": 74,
+        "0x48": 2,
+        "0x52": 4,
+        "0x54": 15,
+        "0x55": 5,
+        "0x56": 15,
+        "0x57": 12,
+        "0x58": 44,
+        "0x72": 4,
+        "0x74": 17,
+        "0x79": 2
+      },
+      "id_mappings": {
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x04": {
+          "source_id": 4,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 18
+        },
+        "0x05": {
+          "source_id": 5,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x06": {
+          "source_id": 6,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 38
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 13
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 4
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 5
+        },
+        "0x44": {
+          "source_id": 68,
+          "target_id": 71,
+          "detail": "round_bumper_to_bumper",
+          "category": "translated_s1_handler",
+          "records": 74
+        },
+        "0x48": {
+          "source_id": 72,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x52": {
+          "source_id": 82,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x54": {
+          "source_id": 84,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 15
+        },
+        "0x55": {
+          "source_id": 85,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x56": {
+          "source_id": 86,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 15
+        },
+        "0x57": {
+          "source_id": 87,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 12
+        },
+        "0x58": {
+          "source_id": 88,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 44
+        },
+        "0x72": {
+          "source_id": 114,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 17
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        }
+      }
+    },
+    "CNZ_1.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "52693c6dd9a4c39de780f99683c2e921a91f092f",
+      "translated_sha1": "f4ff1f7a354a5d724c7bd37bc47c8bbff57c7636",
+      "source_bytes": 1716,
+      "translated_bytes": 1722,
+      "placements": 286,
+      "counts": {
+        "shared_s1_handler": 22,
+        "translated_s1_handler": 74,
+        "unsupported_s2_placeholder": 190
+      },
+      "source_object_counts": {
+        "0x03": 6,
+        "0x04": 18,
+        "0x05": 7,
+        "0x06": 38,
+        "0x0D": 1,
+        "0x26": 13,
+        "0x36": 4,
+        "0x41": 5,
+        "0x44": 74,
+        "0x48": 2,
+        "0x52": 4,
+        "0x54": 15,
+        "0x55": 5,
+        "0x56": 15,
+        "0x57": 12,
+        "0x58": 44,
+        "0x72": 4,
+        "0x74": 17,
+        "0x79": 2
+      },
+      "id_mappings": {
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x04": {
+          "source_id": 4,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 18
+        },
+        "0x05": {
+          "source_id": 5,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x06": {
+          "source_id": 6,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 38
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 13
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 4
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 5
+        },
+        "0x44": {
+          "source_id": 68,
+          "target_id": 71,
+          "detail": "round_bumper_to_bumper",
+          "category": "translated_s1_handler",
+          "records": 74
+        },
+        "0x48": {
+          "source_id": 72,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x52": {
+          "source_id": 82,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x54": {
+          "source_id": 84,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 15
+        },
+        "0x55": {
+          "source_id": 85,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x56": {
+          "source_id": 86,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 15
+        },
+        "0x57": {
+          "source_id": 87,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 12
+        },
+        "0x58": {
+          "source_id": 88,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 44
+        },
+        "0x72": {
+          "source_id": 114,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 17
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        }
+      }
+    },
+    "CNZ_1_2P (REV00).bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "cfccccaac33f961b4cee0885e281e0a2f9ec307f",
+      "translated_sha1": "f9d8f4a306fbf53b1e1872dc44b4072f34cc79b7",
+      "source_bytes": 1122,
+      "translated_bytes": 1128,
+      "placements": 187,
+      "counts": {
+        "shared_s1_handler": 22,
+        "translated_s1_handler": 40,
+        "unsupported_s2_placeholder": 125
+      },
+      "source_object_counts": {
+        "0x03": 6,
+        "0x04": 18,
+        "0x05": 7,
+        "0x06": 28,
+        "0x0D": 1,
+        "0x26": 13,
+        "0x36": 4,
+        "0x41": 5,
+        "0x44": 40,
+        "0x48": 2,
+        "0x52": 4,
+        "0x54": 10,
+        "0x55": 5,
+        "0x56": 9,
+        "0x57": 7,
+        "0x58": 7,
+        "0x72": 4,
+        "0x74": 15,
+        "0x79": 2
+      },
+      "id_mappings": {
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x04": {
+          "source_id": 4,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 18
+        },
+        "0x05": {
+          "source_id": 5,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x06": {
+          "source_id": 6,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 28
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 13
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 4
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 5
+        },
+        "0x44": {
+          "source_id": 68,
+          "target_id": 71,
+          "detail": "round_bumper_to_bumper",
+          "category": "translated_s1_handler",
+          "records": 40
+        },
+        "0x48": {
+          "source_id": 72,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x52": {
+          "source_id": 82,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x54": {
+          "source_id": 84,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x55": {
+          "source_id": 85,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x56": {
+          "source_id": 86,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x57": {
+          "source_id": 87,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x58": {
+          "source_id": 88,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x72": {
+          "source_id": 114,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 15
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        }
+      }
+    },
+    "CNZ_1_2P.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "1dfe5a7dbf3ef3521d5d308e71f88c1f36fa25a4",
+      "translated_sha1": "074c6f059b2f7e183560edb4aae5376a6db073bd",
+      "source_bytes": 1122,
+      "translated_bytes": 1128,
+      "placements": 187,
+      "counts": {
+        "shared_s1_handler": 22,
+        "translated_s1_handler": 40,
+        "unsupported_s2_placeholder": 125
+      },
+      "source_object_counts": {
+        "0x03": 6,
+        "0x04": 18,
+        "0x05": 7,
+        "0x06": 28,
+        "0x0D": 1,
+        "0x26": 13,
+        "0x36": 4,
+        "0x41": 5,
+        "0x44": 40,
+        "0x48": 2,
+        "0x52": 4,
+        "0x54": 10,
+        "0x55": 5,
+        "0x56": 9,
+        "0x57": 7,
+        "0x58": 7,
+        "0x72": 4,
+        "0x74": 15,
+        "0x79": 2
+      },
+      "id_mappings": {
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x04": {
+          "source_id": 4,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 18
+        },
+        "0x05": {
+          "source_id": 5,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x06": {
+          "source_id": 6,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 28
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 13
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 4
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 5
+        },
+        "0x44": {
+          "source_id": 68,
+          "target_id": 71,
+          "detail": "round_bumper_to_bumper",
+          "category": "translated_s1_handler",
+          "records": 40
+        },
+        "0x48": {
+          "source_id": 72,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x52": {
+          "source_id": 82,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x54": {
+          "source_id": 84,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x55": {
+          "source_id": 85,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x56": {
+          "source_id": 86,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x57": {
+          "source_id": 87,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x58": {
+          "source_id": 88,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x72": {
+          "source_id": 114,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 15
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        }
+      }
+    },
+    "CNZ_2 (REV00).bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "ab5d2c3e5148bde6458de53ca8f6a2c373ae51a0",
+      "translated_sha1": "f07cc7944bcada00778cd7d1c040b03dcc6a9769",
+      "source_bytes": 1524,
+      "translated_bytes": 1530,
+      "placements": 254,
+      "counts": {
+        "shared_s1_handler": 25,
+        "translated_s1_handler": 43,
+        "unsupported_s2_placeholder": 186
+      },
+      "source_object_counts": {
+        "0x03": 9,
+        "0x04": 16,
+        "0x05": 7,
+        "0x06": 25,
+        "0x0D": 1,
+        "0x26": 16,
+        "0x3E": 1,
+        "0x41": 9,
+        "0x44": 43,
+        "0x48": 6,
+        "0x52": 4,
+        "0x54": 8,
+        "0x55": 11,
+        "0x56": 14,
+        "0x57": 6,
+        "0x58": 54,
+        "0x72": 4,
+        "0x74": 18,
+        "0x79": 2
+      },
+      "id_mappings": {
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x04": {
+          "source_id": 4,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 16
+        },
+        "0x05": {
+          "source_id": 5,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x06": {
+          "source_id": 6,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 25
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 16
+        },
+        "0x3E": {
+          "source_id": 62,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 9
+        },
+        "0x44": {
+          "source_id": 68,
+          "target_id": 71,
+          "detail": "round_bumper_to_bumper",
+          "category": "translated_s1_handler",
+          "records": 43
+        },
+        "0x48": {
+          "source_id": 72,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x52": {
+          "source_id": 82,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x54": {
+          "source_id": 84,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x55": {
+          "source_id": 85,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x56": {
+          "source_id": 86,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 14
+        },
+        "0x57": {
+          "source_id": 87,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x58": {
+          "source_id": 88,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 54
+        },
+        "0x72": {
+          "source_id": 114,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 18
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        }
+      }
+    },
+    "CNZ_2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "3eb06ba0f2f337844113cb0410513f35a7dee016",
+      "translated_sha1": "ba70ef20c764faf1c05d9f202d1c158242e2b377",
+      "source_bytes": 1524,
+      "translated_bytes": 1530,
+      "placements": 254,
+      "counts": {
+        "shared_s1_handler": 25,
+        "translated_s1_handler": 43,
+        "unsupported_s2_placeholder": 186
+      },
+      "source_object_counts": {
+        "0x03": 9,
+        "0x04": 16,
+        "0x05": 7,
+        "0x06": 25,
+        "0x0D": 1,
+        "0x26": 16,
+        "0x3E": 1,
+        "0x41": 9,
+        "0x44": 43,
+        "0x48": 6,
+        "0x52": 4,
+        "0x54": 8,
+        "0x55": 11,
+        "0x56": 14,
+        "0x57": 6,
+        "0x58": 54,
+        "0x72": 4,
+        "0x74": 18,
+        "0x79": 2
+      },
+      "id_mappings": {
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x04": {
+          "source_id": 4,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 16
+        },
+        "0x05": {
+          "source_id": 5,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x06": {
+          "source_id": 6,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 25
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 16
+        },
+        "0x3E": {
+          "source_id": 62,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 9
+        },
+        "0x44": {
+          "source_id": 68,
+          "target_id": 71,
+          "detail": "round_bumper_to_bumper",
+          "category": "translated_s1_handler",
+          "records": 43
+        },
+        "0x48": {
+          "source_id": 72,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x52": {
+          "source_id": 82,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x54": {
+          "source_id": 84,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x55": {
+          "source_id": 85,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x56": {
+          "source_id": 86,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 14
+        },
+        "0x57": {
+          "source_id": 87,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x58": {
+          "source_id": 88,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 54
+        },
+        "0x72": {
+          "source_id": 114,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 18
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        }
+      }
+    },
+    "CNZ_2_2P (REV00).bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "360cbd15bbae518504b23fe01c3adf19873720e4",
+      "translated_sha1": "9784a16fd5e514bd9a67fb3ecc90aba8536cb387",
+      "source_bytes": 1008,
+      "translated_bytes": 1014,
+      "placements": 168,
+      "counts": {
+        "shared_s1_handler": 20,
+        "translated_s1_handler": 18,
+        "unsupported_s2_placeholder": 130
+      },
+      "source_object_counts": {
+        "0x03": 9,
+        "0x04": 16,
+        "0x05": 7,
+        "0x06": 20,
+        "0x0D": 1,
+        "0x26": 13,
+        "0x3E": 1,
+        "0x41": 7,
+        "0x44": 18,
+        "0x48": 5,
+        "0x52": 4,
+        "0x54": 4,
+        "0x55": 11,
+        "0x56": 10,
+        "0x57": 2,
+        "0x58": 21,
+        "0x72": 4,
+        "0x74": 13,
+        "0x79": 2
+      },
+      "id_mappings": {
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x04": {
+          "source_id": 4,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 16
+        },
+        "0x05": {
+          "source_id": 5,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x06": {
+          "source_id": 6,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 20
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 13
+        },
+        "0x3E": {
+          "source_id": 62,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 7
+        },
+        "0x44": {
+          "source_id": 68,
+          "target_id": 71,
+          "detail": "round_bumper_to_bumper",
+          "category": "translated_s1_handler",
+          "records": 18
+        },
+        "0x48": {
+          "source_id": 72,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x52": {
+          "source_id": 82,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x54": {
+          "source_id": 84,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x55": {
+          "source_id": 85,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x56": {
+          "source_id": 86,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x57": {
+          "source_id": 87,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x58": {
+          "source_id": 88,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 21
+        },
+        "0x72": {
+          "source_id": 114,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 13
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        }
+      }
+    },
+    "CNZ_2_2P.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "27c70f0d2b6f607b582c6a936541ecd646741781",
+      "translated_sha1": "534f9a88fd6f1ce991acbf27522fa7ad52fc8e78",
+      "source_bytes": 1008,
+      "translated_bytes": 1014,
+      "placements": 168,
+      "counts": {
+        "shared_s1_handler": 20,
+        "translated_s1_handler": 18,
+        "unsupported_s2_placeholder": 130
+      },
+      "source_object_counts": {
+        "0x03": 9,
+        "0x04": 16,
+        "0x05": 7,
+        "0x06": 20,
+        "0x0D": 1,
+        "0x26": 13,
+        "0x3E": 1,
+        "0x41": 7,
+        "0x44": 18,
+        "0x48": 5,
+        "0x52": 4,
+        "0x54": 4,
+        "0x55": 11,
+        "0x56": 10,
+        "0x57": 2,
+        "0x58": 21,
+        "0x72": 4,
+        "0x74": 13,
+        "0x79": 2
+      },
+      "id_mappings": {
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x04": {
+          "source_id": 4,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 16
+        },
+        "0x05": {
+          "source_id": 5,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x06": {
+          "source_id": 6,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 20
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 13
+        },
+        "0x3E": {
+          "source_id": 62,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 7
+        },
+        "0x44": {
+          "source_id": 68,
+          "target_id": 71,
+          "detail": "round_bumper_to_bumper",
+          "category": "translated_s1_handler",
+          "records": 18
+        },
+        "0x48": {
+          "source_id": 72,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x52": {
+          "source_id": 82,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x54": {
+          "source_id": 84,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x55": {
+          "source_id": 85,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x56": {
+          "source_id": 86,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x57": {
+          "source_id": 87,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x58": {
+          "source_id": 88,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 21
+        },
+        "0x72": {
+          "source_id": 114,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 13
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        }
+      }
+    },
+    "CPZ_1.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "2e39689055eee56632c5ce2cec3b0fa6862212e4",
+      "translated_sha1": "7ba28f48450ad90f60dd0a2687cf5a3d92e78f34",
+      "source_bytes": 918,
+      "translated_bytes": 924,
+      "placements": 153,
+      "counts": {
+        "shared_s1_handler": 37,
+        "translated_s1_handler": 2,
+        "unsupported_s2_placeholder": 114
+      },
+      "source_object_counts": {
+        "0x03": 60,
+        "0x0B": 4,
+        "0x0D": 1,
+        "0x19": 7,
+        "0x1B": 8,
+        "0x1D": 7,
+        "0x1E": 9,
+        "0x25": 10,
+        "0x26": 20,
+        "0x27": 2,
+        "0x2D": 2,
+        "0x32": 4,
+        "0x41": 5,
+        "0x6B": 2,
+        "0x74": 2,
+        "0x78": 2,
+        "0x79": 3,
+        "0x7B": 5
+      },
+      "id_mappings": {
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 60
+        },
+        "0x0B": {
+          "source_id": 11,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x19": {
+          "source_id": 25,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x1B": {
+          "source_id": 27,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x1D": {
+          "source_id": 29,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x1E": {
+          "source_id": 30,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x25": {
+          "source_id": 37,
+          "target_id": 37,
+          "detail": "ring",
+          "category": "shared_s1_handler",
+          "records": 10
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 20
+        },
+        "0x27": {
+          "source_id": 39,
+          "target_id": 39,
+          "detail": "explosion",
+          "category": "shared_s1_handler",
+          "records": 2
+        },
+        "0x2D": {
+          "source_id": 45,
+          "target_id": 113,
+          "detail": "one_way_barrier_to_invisible_barrier",
+          "category": "translated_s1_handler",
+          "records": 2
+        },
+        "0x32": {
+          "source_id": 50,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 5
+        },
+        "0x6B": {
+          "source_id": 107,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x78": {
+          "source_id": 120,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x7B": {
+          "source_id": 123,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        }
+      }
+    },
+    "CPZ_2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "ab723826227b31cf59a29addd6a881f276da7b82",
+      "translated_sha1": "33ca0a7b4b7d76cf8fa490b6f3a8bf56ebf6bbc0",
+      "source_bytes": 1212,
+      "translated_bytes": 1218,
+      "placements": 202,
+      "counts": {
+        "shared_s1_handler": 30,
+        "translated_s1_handler": 4,
+        "unsupported_s2_placeholder": 168
+      },
+      "source_object_counts": {
+        "0x03": 59,
+        "0x0B": 14,
+        "0x19": 6,
+        "0x1B": 12,
+        "0x1E": 7,
+        "0x25": 1,
+        "0x26": 20,
+        "0x27": 3,
+        "0x2D": 4,
+        "0x32": 3,
+        "0x36": 3,
+        "0x3E": 1,
+        "0x40": 6,
+        "0x41": 3,
+        "0x6B": 28,
+        "0x74": 16,
+        "0x78": 4,
+        "0x79": 5,
+        "0x7A": 3,
+        "0x7B": 4
+      },
+      "id_mappings": {
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 59
+        },
+        "0x0B": {
+          "source_id": 11,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 14
+        },
+        "0x19": {
+          "source_id": 25,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x1B": {
+          "source_id": 27,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 12
+        },
+        "0x1E": {
+          "source_id": 30,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x25": {
+          "source_id": 37,
+          "target_id": 37,
+          "detail": "ring",
+          "category": "shared_s1_handler",
+          "records": 1
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 20
+        },
+        "0x27": {
+          "source_id": 39,
+          "target_id": 39,
+          "detail": "explosion",
+          "category": "shared_s1_handler",
+          "records": 3
+        },
+        "0x2D": {
+          "source_id": 45,
+          "target_id": 113,
+          "detail": "one_way_barrier_to_invisible_barrier",
+          "category": "translated_s1_handler",
+          "records": 4
+        },
+        "0x32": {
+          "source_id": 50,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 3
+        },
+        "0x3E": {
+          "source_id": 62,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x40": {
+          "source_id": 64,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 3
+        },
+        "0x6B": {
+          "source_id": 107,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 28
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 16
+        },
+        "0x78": {
+          "source_id": 120,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x7A": {
+          "source_id": 122,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x7B": {
+          "source_id": 123,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        }
+      }
+    },
+    "DEZ_1.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "827c458b6ad267bd0b0e3291219ad6e4ec386eaf",
+      "translated_sha1": "0435ff9b9bc282b307342f22fe87cfbc027ba84b",
+      "source_bytes": 30,
+      "translated_bytes": 36,
+      "placements": 5,
+      "counts": {
+        "translated_s1_handler": 4,
+        "unsupported_s2_placeholder": 1
+      },
+      "source_object_counts": {
+        "0x2D": 3,
+        "0x46": 1,
+        "0x47": 1
+      },
+      "id_mappings": {
+        "0x2D": {
+          "source_id": 45,
+          "target_id": 113,
+          "detail": "one_way_barrier_to_invisible_barrier",
+          "category": "translated_s1_handler",
+          "records": 3
+        },
+        "0x46": {
+          "source_id": 70,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x47": {
+          "source_id": 71,
+          "target_id": 50,
+          "detail": "button_to_button",
+          "category": "translated_s1_handler",
+          "records": 1
+        }
+      }
+    },
+    "DEZ_2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "translated_sha1": "5a379a38edd35572b19064af6f7aaef06cd53749",
+      "source_bytes": 0,
+      "translated_bytes": 6,
+      "placements": 0,
+      "counts": {},
+      "source_object_counts": {},
+      "id_mappings": {}
+    },
+    "EHZ_1.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "d3fc772d02e308434e209f0f589657449250cd3a",
+      "translated_sha1": "6dc6e8a06fed4183a1c173a509ef067542776e42",
+      "source_bytes": 810,
+      "translated_bytes": 816,
+      "placements": 135,
+      "counts": {
+        "shared_s1_handler": 39,
+        "unsupported_s2_placeholder": 96
+      },
+      "source_object_counts": {
+        "0x03": 19,
+        "0x06": 3,
+        "0x0D": 1,
+        "0x11": 7,
+        "0x18": 7,
+        "0x1C": 14,
+        "0x1D": 8,
+        "0x26": 13,
+        "0x36": 12,
+        "0x41": 14,
+        "0x49": 10,
+        "0x4B": 11,
+        "0x5C": 13,
+        "0x79": 3
+      },
+      "id_mappings": {
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 19
+        },
+        "0x06": {
+          "source_id": 6,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x11": {
+          "source_id": 17,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x18": {
+          "source_id": 24,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x1C": {
+          "source_id": 28,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 14
+        },
+        "0x1D": {
+          "source_id": 29,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 13
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 12
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 14
+        },
+        "0x49": {
+          "source_id": 73,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x4B": {
+          "source_id": 75,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x5C": {
+          "source_id": 92,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 13
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        }
+      }
+    },
+    "EHZ_2 (REV00).bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "105b57d2e566851d5e0e5ec1b1bc7f79fef78468",
+      "translated_sha1": "95e8f049a7215d1a5935809ab9142b2b9dd74586",
+      "source_bytes": 948,
+      "translated_bytes": 954,
+      "placements": 158,
+      "counts": {
+        "shared_s1_handler": 44,
+        "unsupported_s2_placeholder": 114
+      },
+      "source_object_counts": {
+        "0x03": 34,
+        "0x06": 4,
+        "0x0D": 1,
+        "0x11": 7,
+        "0x18": 11,
+        "0x1C": 14,
+        "0x1D": 9,
+        "0x26": 12,
+        "0x36": 20,
+        "0x3E": 1,
+        "0x41": 12,
+        "0x49": 8,
+        "0x4B": 12,
+        "0x5C": 8,
+        "0x79": 5
+      },
+      "id_mappings": {
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 34
+        },
+        "0x06": {
+          "source_id": 6,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x11": {
+          "source_id": 17,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x18": {
+          "source_id": 24,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x1C": {
+          "source_id": 28,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 14
+        },
+        "0x1D": {
+          "source_id": 29,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 12
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 20
+        },
+        "0x3E": {
+          "source_id": 62,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 12
+        },
+        "0x49": {
+          "source_id": 73,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x4B": {
+          "source_id": 75,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 12
+        },
+        "0x5C": {
+          "source_id": 92,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        }
+      }
+    },
+    "EHZ_2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "cea83c104648e9475d7e81330a157244ac33e8e0",
+      "translated_sha1": "f87b0130e1d038fb0abddcf8d9ba5e33750bb8c5",
+      "source_bytes": 948,
+      "translated_bytes": 954,
+      "placements": 158,
+      "counts": {
+        "shared_s1_handler": 44,
+        "unsupported_s2_placeholder": 114
+      },
+      "source_object_counts": {
+        "0x03": 34,
+        "0x06": 4,
+        "0x0D": 1,
+        "0x11": 7,
+        "0x18": 11,
+        "0x1C": 14,
+        "0x1D": 9,
+        "0x26": 12,
+        "0x36": 20,
+        "0x3E": 1,
+        "0x41": 12,
+        "0x49": 8,
+        "0x4B": 12,
+        "0x5C": 8,
+        "0x79": 5
+      },
+      "id_mappings": {
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 34
+        },
+        "0x06": {
+          "source_id": 6,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x11": {
+          "source_id": 17,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x18": {
+          "source_id": 24,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x1C": {
+          "source_id": 28,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 14
+        },
+        "0x1D": {
+          "source_id": 29,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 12
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 20
+        },
+        "0x3E": {
+          "source_id": 62,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 12
+        },
+        "0x49": {
+          "source_id": 73,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x4B": {
+          "source_id": 75,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 12
+        },
+        "0x5C": {
+          "source_id": 92,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        }
+      }
+    },
+    "HPZ_1.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "80b87ae273b0f0866e52bf4b6f42c848da79cabf",
+      "translated_sha1": "5be96bfa932af0687918c513eb213087f79f9f18",
+      "source_bytes": 270,
+      "translated_bytes": 276,
+      "placements": 45,
+      "counts": {
+        "shared_s1_handler": 2,
+        "unsupported_s2_placeholder": 43
+      },
+      "source_object_counts": {
+        "0x04": 2,
+        "0x11": 2,
+        "0x12": 1,
+        "0x13": 8,
+        "0x1A": 2,
+        "0x26": 2,
+        "0x4C": 3,
+        "0x4F": 6,
+        "0x71": 19
+      },
+      "id_mappings": {
+        "0x04": {
+          "source_id": 4,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x11": {
+          "source_id": 17,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x12": {
+          "source_id": 18,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x13": {
+          "source_id": 19,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x1A": {
+          "source_id": 26,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 2
+        },
+        "0x4C": {
+          "source_id": 76,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x4F": {
+          "source_id": 79,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x71": {
+          "source_id": 113,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 19
+        }
+      }
+    },
+    "HPZ_2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "translated_sha1": "5a379a38edd35572b19064af6f7aaef06cd53749",
+      "source_bytes": 0,
+      "translated_bytes": 6,
+      "placements": 0,
+      "counts": {},
+      "source_object_counts": {},
+      "id_mappings": {}
+    },
+    "HTZ_1.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "7ebbc438a17ddb3f39b422bec0ec8b3b522bda4f",
+      "translated_sha1": "6c03dbbf37ef4d52b2164f1ee511ace1987100e1",
+      "source_bytes": 864,
+      "translated_bytes": 870,
+      "placements": 144,
+      "counts": {
+        "shared_s1_handler": 28,
+        "translated_s1_handler": 5,
+        "unsupported_s2_placeholder": 111
+      },
+      "source_object_counts": {
+        "0x03": 18,
+        "0x04": 4,
+        "0x0D": 1,
+        "0x12": 6,
+        "0x14": 9,
+        "0x15": 1,
+        "0x16": 6,
+        "0x18": 8,
+        "0x1C": 16,
+        "0x26": 8,
+        "0x2D": 5,
+        "0x2F": 10,
+        "0x30": 3,
+        "0x31": 9,
+        "0x32": 7,
+        "0x36": 12,
+        "0x41": 8,
+        "0x74": 11,
+        "0x79": 2
+      },
+      "id_mappings": {
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 18
+        },
+        "0x04": {
+          "source_id": 4,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x12": {
+          "source_id": 18,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x14": {
+          "source_id": 20,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x15": {
+          "source_id": 21,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x16": {
+          "source_id": 22,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x18": {
+          "source_id": 24,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x1C": {
+          "source_id": 28,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 16
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 8
+        },
+        "0x2D": {
+          "source_id": 45,
+          "target_id": 113,
+          "detail": "one_way_barrier_to_invisible_barrier",
+          "category": "translated_s1_handler",
+          "records": 5
+        },
+        "0x2F": {
+          "source_id": 47,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x30": {
+          "source_id": 48,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x31": {
+          "source_id": 49,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x32": {
+          "source_id": 50,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 12
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 8
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        }
+      }
+    },
+    "HTZ_2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "0739da0dfcfcf7c9f33a914778f04315e1058e88",
+      "translated_sha1": "1b7ea46d3f96fe15db2f11a700cb842387bd2b2b",
+      "source_bytes": 1554,
+      "translated_bytes": 1560,
+      "placements": 259,
+      "counts": {
+        "shared_s1_handler": 32,
+        "translated_s1_handler": 10,
+        "unsupported_s2_placeholder": 217
+      },
+      "source_object_counts": {
+        "0x03": 35,
+        "0x04": 4,
+        "0x12": 17,
+        "0x14": 4,
+        "0x15": 2,
+        "0x16": 14,
+        "0x18": 24,
+        "0x1C": 35,
+        "0x26": 14,
+        "0x2D": 10,
+        "0x2F": 30,
+        "0x30": 4,
+        "0x31": 21,
+        "0x32": 14,
+        "0x36": 6,
+        "0x3E": 1,
+        "0x41": 12,
+        "0x74": 8,
+        "0x79": 4
+      },
+      "id_mappings": {
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 35
+        },
+        "0x04": {
+          "source_id": 4,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x12": {
+          "source_id": 18,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 17
+        },
+        "0x14": {
+          "source_id": 20,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x15": {
+          "source_id": 21,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x16": {
+          "source_id": 22,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 14
+        },
+        "0x18": {
+          "source_id": 24,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 24
+        },
+        "0x1C": {
+          "source_id": 28,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 35
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 14
+        },
+        "0x2D": {
+          "source_id": 45,
+          "target_id": 113,
+          "detail": "one_way_barrier_to_invisible_barrier",
+          "category": "translated_s1_handler",
+          "records": 10
+        },
+        "0x2F": {
+          "source_id": 47,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 30
+        },
+        "0x30": {
+          "source_id": 48,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x31": {
+          "source_id": 49,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 21
+        },
+        "0x32": {
+          "source_id": 50,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 14
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 6
+        },
+        "0x3E": {
+          "source_id": 62,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 12
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        }
+      }
+    },
+    "MCZ_1.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "4b02f847c9f47470d48523713cdae7d69e739b66",
+      "translated_sha1": "4ee0a00f5b81ddafbd4be3b12d8fd906b9f07913",
+      "source_bytes": 780,
+      "translated_bytes": 786,
+      "placements": 130,
+      "counts": {
+        "shared_s1_handler": 36,
+        "unsupported_s2_placeholder": 94
+      },
+      "source_object_counts": {
+        "0x00": 6,
+        "0x01": 5,
+        "0x0D": 1,
+        "0x15": 1,
+        "0x1E": 6,
+        "0x1F": 19,
+        "0x23": 12,
+        "0x26": 12,
+        "0x2A": 8,
+        "0x36": 13,
+        "0x41": 11,
+        "0x6A": 2,
+        "0x74": 2,
+        "0x75": 8,
+        "0x76": 11,
+        "0x77": 3,
+        "0x79": 3,
+        "0x7A": 3,
+        "0x7F": 4
+      },
+      "id_mappings": {
+        "0x00": {
+          "source_id": 0,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x01": {
+          "source_id": 1,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x15": {
+          "source_id": 21,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x1E": {
+          "source_id": 30,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x1F": {
+          "source_id": 31,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 19
+        },
+        "0x23": {
+          "source_id": 35,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 12
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 12
+        },
+        "0x2A": {
+          "source_id": 42,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 13
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 11
+        },
+        "0x6A": {
+          "source_id": 106,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x75": {
+          "source_id": 117,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x76": {
+          "source_id": 118,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x77": {
+          "source_id": 119,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x7A": {
+          "source_id": 122,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x7F": {
+          "source_id": 127,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        }
+      }
+    },
+    "MCZ_2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "4a2bf45a8ab878337bd226976fa0275de3b2daed",
+      "translated_sha1": "db0a2b0b73e0f20ffa179ac7afe3c0c5d2a09313",
+      "source_bytes": 888,
+      "translated_bytes": 894,
+      "placements": 148,
+      "counts": {
+        "shared_s1_handler": 46,
+        "unsupported_s2_placeholder": 102
+      },
+      "source_object_counts": {
+        "0x00": 8,
+        "0x01": 7,
+        "0x0D": 1,
+        "0x15": 2,
+        "0x1E": 6,
+        "0x1F": 16,
+        "0x23": 14,
+        "0x26": 13,
+        "0x2A": 5,
+        "0x36": 21,
+        "0x3E": 1,
+        "0x40": 9,
+        "0x41": 12,
+        "0x6A": 3,
+        "0x75": 11,
+        "0x76": 3,
+        "0x77": 2,
+        "0x79": 4,
+        "0x7A": 3,
+        "0x7F": 7
+      },
+      "id_mappings": {
+        "0x00": {
+          "source_id": 0,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x01": {
+          "source_id": 1,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x15": {
+          "source_id": 21,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x1E": {
+          "source_id": 30,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x1F": {
+          "source_id": 31,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 16
+        },
+        "0x23": {
+          "source_id": 35,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 14
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 13
+        },
+        "0x2A": {
+          "source_id": 42,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 21
+        },
+        "0x3E": {
+          "source_id": 62,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x40": {
+          "source_id": 64,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 12
+        },
+        "0x6A": {
+          "source_id": 106,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x75": {
+          "source_id": 117,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x76": {
+          "source_id": 118,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x77": {
+          "source_id": 119,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x7A": {
+          "source_id": 122,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x7F": {
+          "source_id": 127,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        }
+      }
+    },
+    "MTZ_1.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "ceb617f18701b9be058033e240709ced236d2b24",
+      "translated_sha1": "52e0ae934ff91efe6360f7d0efa203e9492f257e",
+      "source_bytes": 1158,
+      "translated_bytes": 1164,
+      "placements": 193,
+      "counts": {
+        "shared_s1_handler": 21,
+        "translated_s1_handler": 12,
+        "unsupported_s2_placeholder": 160
+      },
+      "source_object_counts": {
+        "0x06": 5,
+        "0x0D": 1,
+        "0x1C": 1,
+        "0x1F": 3,
+        "0x21": 4,
+        "0x24": 27,
+        "0x26": 10,
+        "0x2D": 3,
+        "0x36": 7,
+        "0x41": 4,
+        "0x42": 4,
+        "0x47": 9,
+        "0x64": 2,
+        "0x65": 32,
+        "0x66": 30,
+        "0x67": 3,
+        "0x68": 9,
+        "0x69": 9,
+        "0x6B": 6,
+        "0x6D": 8,
+        "0x74": 11,
+        "0x79": 5
+      },
+      "id_mappings": {
+        "0x06": {
+          "source_id": 6,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x1C": {
+          "source_id": 28,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x1F": {
+          "source_id": 31,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x21": {
+          "source_id": 33,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x24": {
+          "source_id": 36,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 27
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 10
+        },
+        "0x2D": {
+          "source_id": 45,
+          "target_id": 113,
+          "detail": "one_way_barrier_to_invisible_barrier",
+          "category": "translated_s1_handler",
+          "records": 3
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 7
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 4
+        },
+        "0x42": {
+          "source_id": 66,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x47": {
+          "source_id": 71,
+          "target_id": 50,
+          "detail": "button_to_button",
+          "category": "translated_s1_handler",
+          "records": 9
+        },
+        "0x64": {
+          "source_id": 100,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x65": {
+          "source_id": 101,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 32
+        },
+        "0x66": {
+          "source_id": 102,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 30
+        },
+        "0x67": {
+          "source_id": 103,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x68": {
+          "source_id": 104,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x69": {
+          "source_id": 105,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x6B": {
+          "source_id": 107,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x6D": {
+          "source_id": 109,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        }
+      }
+    },
+    "MTZ_2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "dcd4ca5cba88ee5e7eb32f45eea5e73b171c6aab",
+      "translated_sha1": "5cb8d39f37e84a6dd06c75b569b2b4408f62b318",
+      "source_bytes": 1320,
+      "translated_bytes": 1326,
+      "placements": 220,
+      "counts": {
+        "shared_s1_handler": 30,
+        "translated_s1_handler": 7,
+        "unsupported_s2_placeholder": 183
+      },
+      "source_object_counts": {
+        "0x06": 4,
+        "0x0D": 1,
+        "0x1C": 12,
+        "0x1F": 3,
+        "0x21": 7,
+        "0x24": 21,
+        "0x26": 13,
+        "0x2D": 3,
+        "0x31": 12,
+        "0x36": 11,
+        "0x41": 6,
+        "0x42": 5,
+        "0x47": 4,
+        "0x64": 1,
+        "0x65": 10,
+        "0x66": 19,
+        "0x67": 4,
+        "0x68": 6,
+        "0x69": 9,
+        "0x6B": 14,
+        "0x6C": 9,
+        "0x6D": 12,
+        "0x70": 6,
+        "0x71": 11,
+        "0x72": 2,
+        "0x74": 12,
+        "0x79": 3
+      },
+      "id_mappings": {
+        "0x06": {
+          "source_id": 6,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x1C": {
+          "source_id": 28,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 12
+        },
+        "0x1F": {
+          "source_id": 31,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x21": {
+          "source_id": 33,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x24": {
+          "source_id": 36,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 21
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 13
+        },
+        "0x2D": {
+          "source_id": 45,
+          "target_id": 113,
+          "detail": "one_way_barrier_to_invisible_barrier",
+          "category": "translated_s1_handler",
+          "records": 3
+        },
+        "0x31": {
+          "source_id": 49,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 12
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 11
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 6
+        },
+        "0x42": {
+          "source_id": 66,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x47": {
+          "source_id": 71,
+          "target_id": 50,
+          "detail": "button_to_button",
+          "category": "translated_s1_handler",
+          "records": 4
+        },
+        "0x64": {
+          "source_id": 100,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x65": {
+          "source_id": 101,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x66": {
+          "source_id": 102,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 19
+        },
+        "0x67": {
+          "source_id": 103,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x68": {
+          "source_id": 104,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x69": {
+          "source_id": 105,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x6B": {
+          "source_id": 107,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 14
+        },
+        "0x6C": {
+          "source_id": 108,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x6D": {
+          "source_id": 109,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 12
+        },
+        "0x70": {
+          "source_id": 112,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x71": {
+          "source_id": 113,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x72": {
+          "source_id": 114,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 12
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        }
+      }
+    },
+    "MTZ_3.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "9930bc9b23e9df9a50dac6ce6982b32a8fc8e382",
+      "translated_sha1": "ebffc055f173abcad90b9c867ef5d8415aabb9d9",
+      "source_bytes": 1620,
+      "translated_bytes": 1626,
+      "placements": 270,
+      "counts": {
+        "shared_s1_handler": 34,
+        "translated_s1_handler": 5,
+        "unsupported_s2_placeholder": 231
+      },
+      "source_object_counts": {
+        "0x06": 2,
+        "0x1C": 1,
+        "0x1F": 3,
+        "0x21": 13,
+        "0x24": 42,
+        "0x26": 11,
+        "0x2D": 4,
+        "0x31": 8,
+        "0x36": 14,
+        "0x3E": 1,
+        "0x41": 9,
+        "0x42": 9,
+        "0x47": 1,
+        "0x64": 3,
+        "0x65": 39,
+        "0x66": 11,
+        "0x67": 5,
+        "0x68": 7,
+        "0x69": 10,
+        "0x6A": 2,
+        "0x6B": 8,
+        "0x6C": 1,
+        "0x6D": 5,
+        "0x6E": 28,
+        "0x70": 8,
+        "0x71": 4,
+        "0x72": 4,
+        "0x74": 11,
+        "0x79": 6
+      },
+      "id_mappings": {
+        "0x06": {
+          "source_id": 6,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x1C": {
+          "source_id": 28,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x1F": {
+          "source_id": 31,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x21": {
+          "source_id": 33,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 13
+        },
+        "0x24": {
+          "source_id": 36,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 42
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 11
+        },
+        "0x2D": {
+          "source_id": 45,
+          "target_id": 113,
+          "detail": "one_way_barrier_to_invisible_barrier",
+          "category": "translated_s1_handler",
+          "records": 4
+        },
+        "0x31": {
+          "source_id": 49,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 14
+        },
+        "0x3E": {
+          "source_id": 62,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 9
+        },
+        "0x42": {
+          "source_id": 66,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 9
+        },
+        "0x47": {
+          "source_id": 71,
+          "target_id": 50,
+          "detail": "button_to_button",
+          "category": "translated_s1_handler",
+          "records": 1
+        },
+        "0x64": {
+          "source_id": 100,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x65": {
+          "source_id": 101,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 39
+        },
+        "0x66": {
+          "source_id": 102,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x67": {
+          "source_id": 103,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x68": {
+          "source_id": 104,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x69": {
+          "source_id": 105,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x6A": {
+          "source_id": 106,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x6B": {
+          "source_id": 107,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x6C": {
+          "source_id": 108,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x6D": {
+          "source_id": 109,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x6E": {
+          "source_id": 110,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 28
+        },
+        "0x70": {
+          "source_id": 112,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x71": {
+          "source_id": 113,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x72": {
+          "source_id": 114,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        }
+      }
+    },
+    "OOZ_1.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "0efa799b034411296846ee456e0b5c168ce81147",
+      "translated_sha1": "c3e4c37573a52003beb76216edd5e92470cfca06",
+      "source_bytes": 1134,
+      "translated_bytes": 1140,
+      "placements": 189,
+      "counts": {
+        "shared_s1_handler": 53,
+        "unsupported_s2_placeholder": 136
+      },
+      "source_object_counts": {
+        "0x0D": 1,
+        "0x19": 13,
+        "0x1C": 21,
+        "0x1F": 17,
+        "0x26": 11,
+        "0x33": 11,
+        "0x36": 40,
+        "0x3D": 3,
+        "0x3F": 30,
+        "0x41": 2,
+        "0x48": 16,
+        "0x4A": 14,
+        "0x50": 8,
+        "0x79": 2
+      },
+      "id_mappings": {
+        "0x0D": {
+          "source_id": 13,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x19": {
+          "source_id": 25,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 13
+        },
+        "0x1C": {
+          "source_id": 28,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 21
+        },
+        "0x1F": {
+          "source_id": 31,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 17
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 11
+        },
+        "0x33": {
+          "source_id": 51,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 40
+        },
+        "0x3D": {
+          "source_id": 61,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x3F": {
+          "source_id": 63,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 30
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 2
+        },
+        "0x48": {
+          "source_id": 72,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 16
+        },
+        "0x4A": {
+          "source_id": 74,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 14
+        },
+        "0x50": {
+          "source_id": 80,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        }
+      }
+    },
+    "OOZ_2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "8cb8d72bd4cf8729e4f271498c5438b398a2d1ab",
+      "translated_sha1": "ac5660d0f41ca2497b4b23beec76ef9b4f4638cc",
+      "source_bytes": 1140,
+      "translated_bytes": 1146,
+      "placements": 190,
+      "counts": {
+        "shared_s1_handler": 51,
+        "unsupported_s2_placeholder": 139
+      },
+      "source_object_counts": {
+        "0x15": 1,
+        "0x19": 13,
+        "0x1C": 17,
+        "0x1F": 10,
+        "0x26": 16,
+        "0x33": 8,
+        "0x36": 29,
+        "0x3D": 4,
+        "0x3E": 1,
+        "0x3F": 18,
+        "0x41": 6,
+        "0x43": 6,
+        "0x45": 5,
+        "0x48": 24,
+        "0x4A": 16,
+        "0x50": 12,
+        "0x74": 1,
+        "0x79": 3
+      },
+      "id_mappings": {
+        "0x15": {
+          "source_id": 21,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x19": {
+          "source_id": 25,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 13
+        },
+        "0x1C": {
+          "source_id": 28,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 17
+        },
+        "0x1F": {
+          "source_id": 31,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 16
+        },
+        "0x33": {
+          "source_id": 51,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 29
+        },
+        "0x3D": {
+          "source_id": 61,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 4
+        },
+        "0x3E": {
+          "source_id": 62,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x3F": {
+          "source_id": 63,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 18
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 6
+        },
+        "0x43": {
+          "source_id": 67,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x45": {
+          "source_id": 69,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x48": {
+          "source_id": 72,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 24
+        },
+        "0x4A": {
+          "source_id": 74,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 16
+        },
+        "0x50": {
+          "source_id": 80,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 12
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        }
+      }
+    },
+    "SCZ_1.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "56c55a9a420c15d043f08c0b5cfe8bb3e1e02038",
+      "translated_sha1": "51d06dedf164451a11d9a3731d8914dea081c184",
+      "source_bytes": 360,
+      "translated_bytes": 366,
+      "placements": 60,
+      "counts": {
+        "unsupported_s2_placeholder": 60
+      },
+      "source_object_counts": {
+        "0x03": 1,
+        "0x19": 23,
+        "0x1A": 10,
+        "0x2C": 19,
+        "0x32": 1,
+        "0x33": 3,
+        "0x34": 1,
+        "0x35": 2
+      },
+      "id_mappings": {
+        "0x03": {
+          "source_id": 3,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x19": {
+          "source_id": 25,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 23
+        },
+        "0x1A": {
+          "source_id": 26,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x2C": {
+          "source_id": 44,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 19
+        },
+        "0x32": {
+          "source_id": 50,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x33": {
+          "source_id": 51,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x34": {
+          "source_id": 52,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x35": {
+          "source_id": 53,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        }
+      }
+    },
+    "SCZ_2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "translated_sha1": "5a379a38edd35572b19064af6f7aaef06cd53749",
+      "source_bytes": 0,
+      "translated_bytes": 6,
+      "placements": 0,
+      "counts": {},
+      "source_object_counts": {},
+      "id_mappings": {}
+    },
+    "WFZ_1 (REV00).bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "20f99399f18bcdb64f14276ae76e2be1e2b86f4f",
+      "translated_sha1": "894d89859049bd95e2283813a79f9a24771e8cd9",
+      "source_bytes": 942,
+      "translated_bytes": 948,
+      "placements": 157,
+      "counts": {
+        "shared_s1_handler": 33,
+        "translated_s1_handler": 11,
+        "unsupported_s2_placeholder": 113
+      },
+      "source_object_counts": {
+        "0x00": 10,
+        "0x0B": 11,
+        "0x19": 16,
+        "0x26": 19,
+        "0x2D": 11,
+        "0x2E": 10,
+        "0x32": 2,
+        "0x34": 12,
+        "0x35": 8,
+        "0x36": 5,
+        "0x38": 5,
+        "0x39": 6,
+        "0x3A": 2,
+        "0x3C": 2,
+        "0x3D": 5,
+        "0x3E": 7,
+        "0x40": 8,
+        "0x41": 4,
+        "0x42": 1,
+        "0x45": 1,
+        "0x59": 3,
+        "0x72": 1,
+        "0x74": 5,
+        "0x79": 3
+      },
+      "id_mappings": {
+        "0x00": {
+          "source_id": 0,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x0B": {
+          "source_id": 11,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x19": {
+          "source_id": 25,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 16
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 19
+        },
+        "0x2D": {
+          "source_id": 45,
+          "target_id": 113,
+          "detail": "one_way_barrier_to_invisible_barrier",
+          "category": "translated_s1_handler",
+          "records": 11
+        },
+        "0x2E": {
+          "source_id": 46,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x32": {
+          "source_id": 50,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x34": {
+          "source_id": 52,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 12
+        },
+        "0x35": {
+          "source_id": 53,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 5
+        },
+        "0x38": {
+          "source_id": 56,
+          "target_id": 56,
+          "detail": "shield",
+          "category": "shared_s1_handler",
+          "records": 5
+        },
+        "0x39": {
+          "source_id": 57,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x3A": {
+          "source_id": 58,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x3C": {
+          "source_id": 60,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x3D": {
+          "source_id": 61,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x3E": {
+          "source_id": 62,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x40": {
+          "source_id": 64,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 4
+        },
+        "0x42": {
+          "source_id": 66,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x45": {
+          "source_id": 69,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x59": {
+          "source_id": 89,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x72": {
+          "source_id": 114,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        }
+      }
+    },
+    "WFZ_1.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "02b405f7d824b87ec6547d2a8a7cf35587dce871",
+      "translated_sha1": "72b0d261b7de877ed41a342bca5493484cc0a040",
+      "source_bytes": 942,
+      "translated_bytes": 948,
+      "placements": 157,
+      "counts": {
+        "shared_s1_handler": 33,
+        "translated_s1_handler": 11,
+        "unsupported_s2_placeholder": 113
+      },
+      "source_object_counts": {
+        "0x00": 10,
+        "0x0B": 11,
+        "0x19": 16,
+        "0x26": 19,
+        "0x2D": 11,
+        "0x2E": 10,
+        "0x32": 2,
+        "0x34": 12,
+        "0x35": 8,
+        "0x36": 5,
+        "0x38": 5,
+        "0x39": 6,
+        "0x3A": 2,
+        "0x3C": 2,
+        "0x3D": 5,
+        "0x3E": 7,
+        "0x40": 8,
+        "0x41": 4,
+        "0x42": 1,
+        "0x45": 1,
+        "0x59": 3,
+        "0x72": 1,
+        "0x74": 5,
+        "0x79": 3
+      },
+      "id_mappings": {
+        "0x00": {
+          "source_id": 0,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x0B": {
+          "source_id": 11,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 11
+        },
+        "0x19": {
+          "source_id": 25,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 16
+        },
+        "0x26": {
+          "source_id": 38,
+          "target_id": 38,
+          "detail": "monitor",
+          "category": "shared_s1_handler",
+          "records": 19
+        },
+        "0x2D": {
+          "source_id": 45,
+          "target_id": 113,
+          "detail": "one_way_barrier_to_invisible_barrier",
+          "category": "translated_s1_handler",
+          "records": 11
+        },
+        "0x2E": {
+          "source_id": 46,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 10
+        },
+        "0x32": {
+          "source_id": 50,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x34": {
+          "source_id": 52,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 12
+        },
+        "0x35": {
+          "source_id": 53,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x36": {
+          "source_id": 54,
+          "target_id": 54,
+          "detail": "spikes",
+          "category": "shared_s1_handler",
+          "records": 5
+        },
+        "0x38": {
+          "source_id": 56,
+          "target_id": 56,
+          "detail": "shield",
+          "category": "shared_s1_handler",
+          "records": 5
+        },
+        "0x39": {
+          "source_id": 57,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 6
+        },
+        "0x3A": {
+          "source_id": 58,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x3C": {
+          "source_id": 60,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 2
+        },
+        "0x3D": {
+          "source_id": 61,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x3E": {
+          "source_id": 62,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 7
+        },
+        "0x40": {
+          "source_id": 64,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 8
+        },
+        "0x41": {
+          "source_id": 65,
+          "target_id": 65,
+          "detail": "spring",
+          "category": "shared_s1_handler",
+          "records": 4
+        },
+        "0x42": {
+          "source_id": 66,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x45": {
+          "source_id": 69,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x59": {
+          "source_id": 89,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        },
+        "0x72": {
+          "source_id": 114,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 1
+        },
+        "0x74": {
+          "source_id": 116,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 5
+        },
+        "0x79": {
+          "source_id": 121,
+          "target_id": 113,
+          "detail": "s1_invisible_barrier",
+          "category": "unsupported_s2_placeholder",
+          "records": 3
+        }
+      }
+    },
+    "WFZ_2.bin": {
+      "source": "REDACTED_LOCAL_PATH",
+      "source_sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "translated_sha1": "5a379a38edd35572b19064af6f7aaef06cd53749",
+      "source_bytes": 0,
+      "translated_bytes": 6,
+      "placements": 0,
+      "counts": {},
+      "source_object_counts": {},
+      "id_mappings": {}
+    }
+  },
+  "runtime_stream": "REDACTED_LOCAL_PATH",
+  "runtime_status": "translated_stream_embedded_by_forward_scourge_build"
+}
