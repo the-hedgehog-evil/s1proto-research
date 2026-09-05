@@ -7,7 +7,7 @@ authors:
 date-released: 2026-09-05
 version: "0.1.0-research"
 license: MIT
-repository-code: "https://github.com/REPLACE_WITH_RESEARCH_REPOSITORY"
+repository-code: "https://github.com/the-hedgehog-evil/s1proto-research/tree/main/sonic-devkit"
 keywords:
   - Sega Genesis
   - Sonic the Hedgehog
