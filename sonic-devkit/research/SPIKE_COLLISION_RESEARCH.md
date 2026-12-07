@@ -139,6 +139,35 @@ The Beta 5 instruction pair has bytes `4A 69 00 30 66 26`. The branch goes to an
 
 **Cross-check 3: Is the community Beta 4 build bit-perfect?** No. The pinned project's checked-in build has SHA-1 `381ae8f06a75f7fe35d06d9bb157691b525cd462`, different from the preservation hash. But bytes `[$1225C,$1241C)`, covering the ordinary spike object's dispatch, contact paths, and hurt helper, match the hash-verified Beta 4 image exactly. The archived image, not the repository build, is the authority for the timeline.
 
+### Forensics: why the rebuild was a source trap
+
+The comparison is between the SHA-1-matched [September 18 archival image](https://hiddenpalace.org/Sonic_the_Hedgehog_2_%28Sep_18%2C_1992_prototype_-_Beta_4%29) and the **already checked-in** `Sonic2B4_Built.bin` at [the pinned community revision](https://github.com/desiresin/Sonic-2-Beta-4-Improved/tree/ab66332b488e0ab8c54c98a0bcb0a4d875a9b8f7). I did not build that source and assume it recreated the historical binary. All three artifacts (original Beta 4, original Beta 5, and the rebuild) are 1,048,576 bytes and carry the same header checksum word `$264A`. That field is not a substitute for a cryptographic fingerprint of the entire file.
+
+An equal-address diff of original Beta 4 vs. the rebuild finds **301,101 unequal byte positions in 10,505 contiguous runs**. That is not a count of changed instructions or edits: address shifts can make unchanged data look different at the same offset. Two examples separate those effects:
+
+- **A genuinely different instruction operand:** at `$0003C0`, the original decodes as `move.l #$C0000000,$C00004.l`; the rebuild instead encodes `#$00C00000` to the same destination. That is a different immediate value, not just an address changing because a block moved. This does not, by itself, identify which assembler setting or source change caused it.
+- **A real relocation:** at `$001820`, the original absolute jump targets `$0EC000`; the rebuild targets `$0EBFFE`. The first 256 bytes at the respective targets match exactly. Separately, the pointer at `$007046` changes from `$0C8310` to `$0C830E`, and the first 256 bytes at those respective targets also match. Both are verified examples of two-byte displacement; they do not explain every whole-file mismatch.
+
+The rebuild still agrees with the original on the specific sections used for the spike argument. These are equal-address, byte-for-byte comparisons, with the right endpoint excluded:
+
+| Original Beta 4 vs. checked-in rebuild | Range | Result |
+| --- | --- | --- |
+| Object dispatcher through the `$36` table slot | `[$01291C,$012A2A)` | 270 bytes identical |
+| Object `$36` entry, three contact orientations, and complete shared hurt helper | `[$01225C,$01241C)` | 448 bytes identical; SHA-256 `d18e54de1c5de8a707226229f3a86dc938fa81bfd97b2f8641e87d53adef8c1a` |
+| Beginning of shared damage action through its timer write | `[$03B6BA,$03B75A)` | 160 bytes identical |
+
+So the source trap cuts both ways: **the differing hash disqualifies the rebuild as a stand-in for the whole ROM; it does not invalidate a routine whose reachable code has been checked against the archival bytes.** Use the source for labels and navigation, and the archived image to settle what ran.
+
+### Fresh 68000 decode: isolate the six-byte change
+
+I decoded the original bytes with Capstone 5.0.9 in 68000 big-endian mode, starting at targets recovered from the object's dispatcher and six call sites, not from a blind linear sweep. The Beta 4 helper is 48 bytes; Beta 5's is 54. Strip the new six-byte timer test/exit pair out of Beta 5, restore the earlier star branch's displacement (`$2C → $26`) and normalize the relocated absolute damage-call target (`$03C768 → $03B6BA`), and **the entire resulting helper matches Beta 4 byte for byte**. This is a localized change in the helper, not a claim that the two ROMs differ by only six bytes.
+
+For example, given valid contact, star bit clear, player routine `2`, and a timer word of `$001E`: the Beta 4 helper passes both checks and calls the damage action. At `$0139D0` in Beta 5, `tst.w $30(a1)` clears the zero flag; the following `bne.s` takes the exit at `$0139FC`, so neither the Y-position adjustment nor damage runs. At timer zero the branch is not taken and the earlier behavior remains. This is a worked CPU-path example, not an emulator recording.
+
+Crucially, the *general* contact path was already checking the same timer in both originals: its test is at `$03B6B2` in Beta 4 and `$03C760` in Beta 5, before their respective damage-action entry points. Beta 4 spikes jumped directly to that action and bypassed the general check. Beta 5 adds a separate copy of the check at the spike caller. The code evidence is therefore not just that the timer exists; it shows exactly **which path newly obeys it**.
+
+[Hidden Palace's Beta 4 record](https://hiddenpalace.org/Sonic_the_Hedgehog_2_%28Sep_18%2C_1992_prototype_-_Beta_4%29) lists September 18, 1992 at 14:26:36 and [its Beta 5 record](https://hiddenpalace.org/Sonic_the_Hedgehog_2_%28Sep_21%2C_1992_prototype_-_Beta_5%29) lists September 21 at 10:06:52: a gap of **2 days, 19 hours, 40 minutes, 16 seconds** using the catalog's build-date fields. Both records trace to the same archival `SONIC216.ZIP`, with separate `S2BETA4.SGD` and `S2BETA5.SGD` entries. That is unusually tight evidence for when the check became visible in a surviving build. It is not a source-control timestamp, an author attribution, or evidence of a specific QA report.
+
 **Conclusion:** the post-hit timer gate is absent in the checked September 18 build and present in the checked September 21 build, consistent with the [CENSOR prototype chronology report](https://tcrf.tiago.zip/proto/Proto-3aSonic_the_Hedgehog_2_%28Genesis%29-2fCENSOR_Prototype). Beta 6-B is a separate September 22 build, not the other Beta 6 image. This shows when the change is visible in the examined builds, not when it was written or why. These are static binary results, not new emulator gameplay trials. No ROM images are included here.
 
 ## Intent, the interview, and the Sega question
