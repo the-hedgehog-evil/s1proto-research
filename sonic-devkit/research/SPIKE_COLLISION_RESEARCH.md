@@ -176,6 +176,38 @@ The strongest counterevidence for an intentional **retail repeat-hit** mechanic 
 
 I also consider whether Sega's corporate guidelines might have influenced how Naka described the issue. That is a hypothesis about motive, not a finding established by the surviving code or the interview summary. I have not found a contemporaneous directive or other direct evidence that Sega instructed him to give a contradictory explanation. A full recording, a reliable translation, contemporary development records, and evidence of the relevant communications policy could test that idea. The code can show what a path does; it cannot by itself show what its author intended or later chose to say.
 
+## Two more cross-checks: August prototype and spike platforms
+
+### The star check changed before the post-hit fix
+
+I disassembled the [August 21 archival ROM](https://hiddenpalace.org/Sonic_the_Hedgehog_2_%28Aug_21%2C_1992_prototype%29), SHA-1 `c337d2f11a0630d61fc3c4f95d6e7970bb1f7910`. Its object table slot `$00CFC6` points to ordinary spikes at `$00C818`, agreeing with [the community object's table](https://github.com/Clownacy/Sonic-2-Aug-21st-Disassembly/blob/b823d58bd89d8ee23b37e62692f78be91f977fd0/sonic2alpha.asm#L11109-L11118). The upright, sideways, and inverted contact code selects player 1 or 2 and calls helper `$00C9A4`. Here are the decoded gates:
+
+| Build | Star gate at the spike helper | Routine gate | Post-hit timer gate |
+| --- | --- | --- | --- |
+| Aug. 21, `$00C9A4` | `4A 38 FE 2D` = `tst.b $FFFFFE2D.w`, shared star flag | Player routine byte `$24(a1)` must be below 4 | Absent |
+| Sep. 14, `$0116B0`, and Beta 4, `$0123EC` | `08 29 00 01 00 2B` = `btst #1,$2B(a1)`, contacted player's star bit | Same gate | Absent |
+| Beta 5, `$0139C8` | Same per-player star bit | Same gate | Present: `tst.w $30(a1)`, then early exit if nonzero |
+
+In August the ordinary spike helper calls the hurt action at `$02B4DE`; the [general contact entry](https://github.com/Clownacy/Sonic-2-Aug-21st-Disassembly/blob/b823d58bd89d8ee23b37e62692f78be91f977fd0/sonic2alpha.asm#L18468-L18486) checks the post-hit timer at `$02B4D6` before that entry. This establishes **two separate changes**, not one: the spike helper's star check was moved from a shared flag to player-specific state by the checked September 14 build, and a separate player-specific post-hit timer gate did not appear until the checked Beta 5 build. This traces the damage decision only, not the complete multiplayer power-up system.
+
+### The same six-byte edit also affects object `$76`
+
+Following callers outside ordinary spikes turned up a second affected object. The moving spike platform's side contacts select either player and call a nearby jump stub. That stub jumps to the **same** damage helper as object `$36`:
+
+| Hash-verified build | Object `$76` slot → entry | Side-contact call sites → jump stub → shared helper |
+| --- | --- | --- |
+| Aug. 21 | `$00D0C6 → $01DED4` | `$01DF80 / $01DF94 → $01E04C → $00C9A4` |
+| Beta 4 | `$012B26 → $024BA0` | `$024C4C / $024C60 → $024D18 → $0123EC` |
+| Beta 5 | `$014110 → $0263A8` | `$026454 / $026468 → $026520 → $0139C8` |
+
+The [August source labels the jump explicitly](https://github.com/Clownacy/Sonic-2-Aug-21st-Disassembly/blob/b823d58bd89d8ee23b37e62692f78be91f977fd0/sonic2alpha.asm#L16449-L16461); the [Beta 4 source shows both calls](https://github.com/desiresin/Sonic-2-Beta-4-Improved/blob/ab66332b488e0ab8c54c98a0bcd0a4d875a9b8f7/objects/obj_0x76.asm#L48-L69); the [retail source still routes platform side contacts through the shared helper](https://github.com/sonicretro/s2disasm/blob/dc0296d98db095af5f059a8d69fa1ec3732b8bd3/s2.asm#L55985-L56010). An eligible platform side contact while the player is in routine 2, the star bit is clear, and the flash timer is nonzero thus reaches the damage action in Beta 4 but returns early in Beta 5. This is a code prediction, not a gameplay trial. It neither proves that every form of contact with `$76` takes that path nor implies that every spike-shaped hazard elsewhere in the game was changed.
+
+The [retail Robotnik monitor](https://github.com/sonicretro/s2disasm/blob/dc0296d98db095af5f059a8d69fa1ec3732b8bd3/s2.asm#L25912-L25932) also branches into the same helper. That is a separate retail cross-reference; it does not date when that monitor began using it.
+
+### What the outside records establish
+
+The Video Game History Foundation's [Tom Payne materials](https://library.gamehistory.org/repositories/2/archival_objects/16661) and [preservation overview](https://gamehistory.org/sonic-2s-lost-stages-revealed/) give firsthand production material mainly about levels, visual concepts, and lost stages. [Mark Cerny's interview](https://www.sega-16.com/2006/12/interview-mark-cerny/) is firsthand context for STI and development, but does not identify a spike fix, its author, or a date for the code edit. I found no attributable bug ticket, changelist, or tester log in those sources. The verified build interval and the shared-helper call graph are stronger evidence for **what shipped in the prototypes** than these accounts are for **why it changed**.
+
 ## Worked examples: same contact, different branch
 
 These are code-derived examples with deliberately chosen inputs. They are not recorded emulator runs. A valid contact means the object's pre-damage contact test has already passed.
