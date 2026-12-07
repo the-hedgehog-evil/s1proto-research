@@ -1,6 +1,6 @@
 # Were Sonic's spikes meant to be more dangerous?
 
-**Research direction and contributor:** [CJ Busca (@buscachris)](https://github.com/buscachris). Analysis and drafting were assisted by OpenAI Codex. The prototype ceiling-trap behavior discussed below is my observation; the code comparison is a static reading of the linked community disassemblies. I have not independently rerun all of the described gameplay scenarios for this article.
+The prototype ceiling-trap behavior discussed below is my observation; the code comparison is a static reading of the linked community disassemblies. I have not independently rerun all of the described gameplay scenarios for this article.
 
 I think the early spikes may have been designed to be exceptionally dangerous. The difference between a Marble Zone ceiling trap and ordinary spikes is a real reason to investigate: the game already has a way for a spiked hazard to respect invincibility. The code shows a specific difference in how the hazards enter the damage routine. It does **not**, by itself, tell us whether that difference was a deliberate rule, an unfinished implementation, or an oversight.
 
