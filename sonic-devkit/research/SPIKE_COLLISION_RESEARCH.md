@@ -13,6 +13,8 @@ The **star monitor's invincibility** is a power-up tracked by an invincibility f
 | Sonic 1 prototype, ordinary solid spikes, object `$36` | Its direct damage path does not check the star flag. | The same path does not check the flashing timer. | Prototype [spike object](https://github.com/Filter011/s1-proto-disasm/blob/46f8d7fe6bc504bb29196a167b73181d2967efb0/obj/36%20Spikes.asm#L90-L116) and [general damage handler](https://github.com/Filter011/s1-proto-disasm/blob/46f8d7fe6bc504bb29196a167b73181d2967efb0/obj/Sonic%20ReactToItem.asm#L276-L311) (Filter011, n.d.). |
 | Sonic 1 retail Rev 00 and Rev 01, ordinary spikes | The star flag is checked. | The ordinary builds do not check the flashing timer at the spike damage entry; another hurt-state check still limits when a repeat hit can happen. | Retail [spike object and revision branches](https://github.com/sonicretro/s1disasm/blob/5f1a45e478b7f37004a0931d4ea99db713c607c8/_incObj/36%20Spikes.asm#L111-L145) (Sonic Retro, n.d.). |
 | Sonic 2 Nick Arcade prototype, ordinary spikes | The star flag is checked. | The spike path does not check the flashing timer; a hurt-state check still applies. | Nick Arcade [spike routine](https://github.com/AlexField442/Sonic-2-Nick-Arcade-Disassembly/blob/2a14c39a95549d9c52679fac4d5888c13be3ae9d/s2.asm#L6984-L7003) (AlexField442, n.d.). |
+| Sonic 2 Beta 4, ordinary `$36` spikes | The per-player star bit is checked. | The spike entry skips the post-hit timer test in the general damage entry. | [Spike branches](https://github.com/desiresin/Sonic-2-Beta-4-Improved/blob/ab66332b488e0ab8c54c98a0bcb0a4d875a9b8f7/objects/obj_0x36.asm#L102-L145) and [general vs. direct damage entries](https://github.com/desiresin/Sonic-2-Beta-4-Improved/blob/ab66332b488e0ab8c54c98a0bcb0a4d875a9b8f7/Sonic2B4.asm#L25740-L25772). |
+| Sonic 2 retail disassembly, ordinary `$36` spikes | The per-player star bit is checked. | The shared spike helper also checks the per-player timer. | [Contact paths](https://github.com/sonicretro/s2disasm/blob/dc0296d98db095af5f059a8d69fa1ec3732b8bd3/s2.asm#L29489-L29575) and [protection checks](https://github.com/sonicretro/s2disasm/blob/dc0296d98db095af5f059a8d69fa1ec3732b8bd3/s2.asm#L29583-L29604). |
 
 This comparison concerns the linked versions and ordinary spike object, not every spike-shaped hazard in every build. Community labels and optional fix switches help explain the code; those labels and switches are not, in themselves, original Sega design documentation.
 
@@ -47,15 +49,23 @@ Spikes_Hurt:
 
 The direct call is the mechanism behind the prototype distinction. It also explains why the absence of a check in the general handler is not the issue: the checks exist, but this object takes a different entry point.
 
+### Contact and damage are separate decisions
+
+The prototype's [sideways and upright contact checks](https://github.com/Filter011/s1-proto-disasm/blob/46f8d7fe6bc504bb29196a167b73181d2967efb0/obj/36%20Spikes.asm#L63-L89) can reject a contact before either protection matters. Sideways spikes look for the side-contact result from `SolidObject`; upright variants call `EdgeWall_SolidWall` and filter the return values and vertical velocity. Compare equivalent orientations rather than assuming a visual overlap is a valid hit.
+
+On the eligible path, the spike routine subtracts signed Y velocity shifted left by eight from the player's Y position immediately before calling `HurtSonic`. That's an adjustment of the Y coordinate, not an impalement state. The [damage routine](https://github.com/Filter011/s1-proto-disasm/blob/46f8d7fe6bc504bb29196a167b73181d2967efb0/obj/Sonic%20ReactToItem.asm#L310-L355) still handles shields, rings, and knockback; in normal non-debug play, arriving there unshielded and without rings can lead to `KillSonic`. The damage routine selects a separate sound for spikes, but uses the standard hurt state. The star bypass therefore means **a hit can reach normal damage handling**, not that every contact is lethal.
+
 ## The Marble Zone trap is a meaningful comparison
 
 I observed that the prototype Marble Zone ceiling spike trap causes ordinary damage, and that star invincibility protects against it, while ordinary prototype spikes can still hurt an invincible player. That is a useful controlled question, though the observation needs a recorded, build-identified reproduction.
 
 The code gives the comparison a plausible basis. The prototype's [chained stomper](https://github.com/Filter011/s1-proto-disasm/blob/46f8d7fe6bc504bb29196a167b73181d2967efb0/obj/31%20MZ%20Chained%20Stompers.asm) assigns a damaging collision type to its spiked part; the [sideways stomper](https://github.com/Filter011/s1-proto-disasm/blob/46f8d7fe6bc504bb29196a167b73181d2967efb0/obj/45%20MZ%20Sideways%20Stomper.asm) also uses a damage collision type. These interact with the general collision machinery rather than establishing that all spike art uses object `$36` (Filter011, n.d.). A stomper can also have a separate **crushing** path, so protection against spike contact should not be generalized to every way the trap can kill Sonic.
 
+There is a specific chain to verify: the [chained stomper's setup](https://github.com/Filter011/s1-proto-disasm/blob/46f8d7fe6bc504bb29196a167b73181d2967efb0/obj/31%20MZ%20Chained%20Stompers.asm#L80-L108) marks the spike child with `col_80x32 | col_hurt`; the [collision dispatcher](https://github.com/Filter011/s1-proto-disasm/blob/46f8d7fe6bc504bb29196a167b73181d2967efb0/obj/Sonic%20ReactToItem.asm#L150-L163) sends the `col_hurt` group to `React_ChkHurt`, which tests both protections. The [main block's crush path](https://github.com/Filter011/s1-proto-disasm/blob/46f8d7fe6bc504bb29196a167b73181d2967efb0/obj/31%20MZ%20Chained%20Stompers.asm#L132-L151) is separate: it checks whether Sonic is standing on the block when it is close enough to the ceiling and can call `KillSonic` directly. The code supports distinct predictions for contact with the spike child and for crushing; it does not identify which route a particular recording took without a trace.
+
 This supports my argument that the game could distinguish different hazard behavior. It does not establish that the team consciously chose the `$36` exception: using separate object paths could also leave one path incomplete. A video and trace identifying the exact trap, object ID, collision type, and active flags would make the comparison stronger.
 
-## Retail Rev 01 and the Sonic 2 connection
+## From Sonic 1 retail to Sonic 2
 
 The [retail spike routine](https://github.com/sonicretro/s1disasm/blob/5f1a45e478b7f37004a0931d4ea99db713c607c8/_incObj/36%20Spikes.asm#L111-L145) checks the star flag before calling the damage routine in the ordinary Rev 00 and Rev 01 configurations. Its post-hit flashing check, however, is part of the optional bug-fix code for those configurations. The code also checks Sonic's hurt routine, so the result is **not** necessarily a new hit every frame: a repeat hit can occur after that hurt state ends while the flashing timer is still active. The disassembly's separate `Revision=2` branch represents a later patched variant, not the original Rev 01 (Sonic Retro, n.d.).
 
@@ -74,7 +84,11 @@ loc_C736:
         jsr     (HurtSonic).l
 ```
 
-Later chronology needs more work. Sonic SCANF reports the spike bug present in the September 18, 1992 Beta 4, while another account places its correction at Beta 5; the available reports should not be treated as a substitute for a matched build-by-build test (Sonic SCANF, n.d.; The Cutting Room Floor, n.d.). A precise fix date and the behavior of each revision remain unverified here.
+**Beta 4: the missing timer check is visible in code.** The [upright, sideways, and upside-down branches](https://github.com/desiresin/Sonic-2-Beta-4-Improved/blob/ab66332b488e0ab8c54c98a0bcb0a4d875a9b8f7/objects/obj_0x36.asm#L45-L125) all reach `loc_123EC`. It checks bit 1 at player offset `$2B` and rejects player routines `>= 4` before calling `Hurt_Player` directly. In the [general damage route](https://github.com/desiresin/Sonic-2-Beta-4-Improved/blob/ab66332b488e0ab8c54c98a0bcb0a4d875a9b8f7/Sonic2B4.asm#L25740-L25772), the same star-bit test occurs just before `Touch_Hurt`, and `Touch_Hurt` reads the word at `$30`. The [hurt action sets that word to `$78`](https://github.com/desiresin/Sonic-2-Beta-4-Improved/blob/ab66332b488e0ab8c54c98a0bcb0a4d875a9b8f7/Sonic2B4.asm#L25777-L25805). Together these identify the field as the post-hit timer and show why it does not gate Beta 4 spike damage: the spike route enters after the test.
+
+**Retail Sonic 2: both protections are checked on the spike path.** The [three ordinary spike orientations](https://github.com/sonicretro/s2disasm/blob/dc0296d98db095af5f059a8d69fa1ec3732b8bd3/s2.asm#L29489-L29575) call `Touch_ChkHurt2` for a contacted player. The [helper](https://github.com/sonicretro/s2disasm/blob/dc0296d98db095af5f059a8d69fa1ec3732b8bd3/s2.asm#L29583-L29604) checks the star bit, `invulnerable_time`, and the hurt/dying routine before calling `HurtCharacter`. The checks use the contacted player object, not a single shared protection state.
+
+That brackets the timer change: **absent in the examined Beta 4 spike path, present in the examined retail path**. It does not establish the first build with the fix. Beta 5 is a candidate reported in secondary accounts, not a verified result of this source audit. These results come from pinned community disassemblies; no byte-for-byte ROM comparison or new emulator run was performed for this update.
 
 ## Intent, the interview, and the Sega question
 
@@ -90,13 +104,25 @@ I also consider whether Sega's corporate guidelines might have influenced how Na
 4. Compare Sonic 1 prototype, retail Rev 00 and Rev 01, then named Sonic 2 prototypes. For Beta 4 and Beta 5, inspect the exact spike paths as well as gameplay; retain the raw observations even if they contradict this interpretation.
 5. Check the disassembly's revision and optional-fix switches before assembling or interpreting it. Record source revision and any patches. Do not distribute copyrighted ROMs as part of the research.
 
+### Record one row per contact, not per visible flash
+
+Use a successful no-protection hit as the positive control. For the post-hit trial, wait for the hurt routine to end **while the timer is still nonzero**, then make eligible contact again; otherwise an early-out for the hurt routine could be mistaken for a timer check. For the star trial, start with the post-hit timer at zero to isolate the power-up. Use a single recorded player and a known ring count, with debug mode off; keep crushing as a separate trial.
+
+`build_sha256, emulator_version, frame, object_id, subtype, orientation, contact_result, player_routine, star_active, post_hit_timer, rings_before, shield_before, reached_hurt, reached_kill`
+
+Log the flags and timer immediately before contact resolves. Save the first contact frame and the first later valid re-contact rather than inferring a repeat hit from the animation. For the Marble Zone control, log the child collision type and confirm whether the breakpoint was in `React_ChkHurt` or the block's direct crush path.
+
 ## References
 
 AlexField442. (n.d.). *Sonic 2 Nick Arcade disassembly* [Source code]. GitHub. https://github.com/AlexField442/Sonic-2-Nick-Arcade-Disassembly/tree/2a14c39a95549d9c52679fac4d5888c13be3ae9d
 
+Desiresin. (n.d.). *Sonic 2 Beta 4 Improved* [Community disassembly, based on Esrael and Puto's work]. https://github.com/desiresin/Sonic-2-Beta-4-Improved/tree/ab66332b488e0ab8c54c98a0bcb0a4d875a9b8f7
+
 Filter011. (n.d.). *Sonic 1 prototype disassembly* [Source code]. GitHub. https://github.com/Filter011/s1-proto-disasm/tree/46f8d7fe6bc504bb29196a167b73181d2967efb0
 
 Sonic Retro. (n.d.). *Sonic 1 disassembly* [Source code]. GitHub. https://github.com/sonicretro/s1disasm/tree/5f1a45e478b7f37004a0931d4ea99db713c607c8
+
+Sonic Retro. (n.d.). *Sonic 2 disassembly* [Source code]. https://github.com/sonicretro/s2disasm/tree/dc0296d98db095af5f059a8d69fa1ec3732b8bd3
 
 Sonic SCANF. (n.d.). *Sonic the Hedgehog 2 (бета 4)* [Sonic the Hedgehog 2 (Beta 4)]. https://info.sonicscanf.org/Sonic_the_Hedgehog_2_%28%D0%B1%D0%B5%D1%82%D0%B0_4%29
 
